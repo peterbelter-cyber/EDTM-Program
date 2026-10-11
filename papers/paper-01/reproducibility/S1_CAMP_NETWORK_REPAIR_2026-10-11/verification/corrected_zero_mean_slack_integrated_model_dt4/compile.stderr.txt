@@ -1,0 +1,12 @@
+In file included from /workspace/scratch/b85d6cd138ba/s1_repair_20261011/verification/graph_invariants.cpp:5:
+/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model_dt4.cpp: In member function ‘void Specialty::recruit(bool, double, std::mt19937_64&)’:
+/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model_dt4.cpp:113:61: warning: unused parameter ‘r’ [-Wunused-parameter]
+  113 |     void recruit(bool replacement,double nc,std::mt19937_64&r){if(!replacement||masters()<=0)return;int vacancies=std::max(0,target(nc)-masters()-apprentices());if(vacancies<=0)return;double capx=masters()*p.teacher_capacity[k]-apprentices();if(capx<=0)return;int opportunities=std::min(vacancies,(int)std::ceil(capx));if(opportunities<=0)return;apps[0]+=opportunities;chains=std::max(chains,std::min(target(nc),target_chains(nc)));}
+      |                                             ~~~~~~~~~~~~~~~~^
+/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model_dt4.cpp: In member function ‘double Pop::cap(int, const Env&) const’:
+/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model_dt4.cpp:142:9: warning: this ‘if’ clause does not guard... [-Wmisleading-indentation]
+  142 |         if(!Hline&&!p.no_penalty)c/=p.cost_ratio;return c;
+      |         ^~
+/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model_dt4.cpp:142:50: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+  142 |         if(!Hline&&!p.no_penalty)c/=p.cost_ratio;return c;
+      |                                                  ^~~~~~

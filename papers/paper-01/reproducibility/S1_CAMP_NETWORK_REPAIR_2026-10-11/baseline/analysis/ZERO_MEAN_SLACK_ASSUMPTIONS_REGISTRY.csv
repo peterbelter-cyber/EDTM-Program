@@ -1,0 +1,54 @@
+category,parameter,central_value,provenance,interpretation_or_limit
+scope,focal experiment,variable positive slack + explicit specialist reproduction + structural discontinuity,integrated design,Primary integrated test
+time,horizon,"12,000 generations / 300,000 years",inherited from variable-slack model,25 years per generation
+time,spatial/demographic macro step,20 generations / 500 years,integration choice,Specialist system is updated within macro step; material time-step sensitivity remains
+time,specialist substep,5 years,uploaded explicit-specialist package,100 specialist updates per 500-year macro step
+initial condition,starting population,"19,988 per lineage",inherited variable-slack camp model,"1,052 camps × 19 people"
+initial condition,starting camp locations,identical,inherited variable-slack camp model,Separate matched landscapes; no direct competition
+initial condition,camp size,19 people,uploaded and inherited,Held equal between lineages
+energetics,maintenance cost c_H,1.0 normalized,inherited,Reference
+energetics,maintenance cost c_N,20/19 = 1.05263,inherited,5.263% premium
+slack,phase range s_N,0.03–0.07 in 0.005 increments,user-directed integrated sweep,Both populations have positive slack
+slack,H slack mapping,s_H = 0.05 + 0.95 s_N,inherited variable-slack model,Proportionally larger H slack
+slack,central N/H slack,0.05 / 0.0975,selected central diagnostic,N usually reaches support; invention remains stochastic
+land,whole-land spear capacity,"1,000,000 H / 950,000 N",inherited,Total baseline capacity fixed across slack treatments
+land,grid,"224×224 = 50,176 camp territories",inherited camp-scale model,"Actual camp territories, not regional macro-sites"
+settlement,initial density,"3 camps per 10,000 km²",inherited,No independent N dispersion multiplier
+settlement,contact radius / decay,50 km / 35 km,inherited,Distance-weighted g
+settlement,settlement search radius,100 km,inherited,Founder-funded camp fission
+settlement,fission rate,0.00075 per camp per generation,inherited,Conditional on demographic surplus
+settlement,founder group,19 people,inherited,Withdrawn from existing camps
+fertility,fertility-margin elasticity,0.0035 per generation,inherited variable-slack model,Scalar energy-margin response retained
+fertility,ordinary attrition,0.00002 per generation,inherited,Background net attrition
+fertility,growth bounds,+0.004 / −0.03 per generation,inherited,Numerical/demographic bounds
+fertility,population age structure,not explicitly integrated,source gap,Uploaded ZIP declared 17 cohorts but omitted exact Leslie rates/source code
+Becker–Murphy,support thresholds,40k / 120k / 250k effective people,uploaded and inherited,Fishing / projectile / storage
+retention,replacement thresholds,40k / 100k / 200k effective people,uploaded and inherited,Below threshold recruitment/replacement is unsupported
+specialists,training duration tau_eff component,10 / 15 / 20 years,uploaded package,Fishing / projectile / storage
+specialists,graduation fidelity,0.88 / 0.82 / 0.76,uploaded package,Probability completed apprentice becomes master
+specialists,teacher capacity,1.0 / 0.8 / 0.6 apprentice contact-units per master per 5 years,uploaded package,Limits simultaneous training
+specialists,master five-year survival,"0.975,0.970,0.960,0.945,0.925,0.890,0.820,0.700,0.520,0.180",uploaded package,Ten specialist age bins; all masters eventually exit
+specialists,supported apprentice dropout,0.03 / 0.04 / 0.05 per 5 years,uploaded package,Package-specific
+specialists,dropout without teacher,0.45 / 0.55 / 0.65 per 5 years,uploaded package,Incomplete competence decays after interruption
+specialists,effective people per target master,5k / 12k / 25k,uploaded package,Controls full-coverage master target
+buffering,effective people per independent chain,12k / 25k / 40k,uploaded package,Population-buffered redundancy
+innovation,per-person mu,2e-5 quanta per effective person per 5 years,uploaded package,Same individual inventiveness for both lineages
+innovation,success per quantum,4.5e-5 / 2.8e-5 / 1.8e-5,uploaded package,Package-specific
+innovation,invention seed,80% target masters; remaining target slots apprentices,reconstructed from uploaded data signatures,Uploaded source code absent
+resources,resource unlocks,+200k aquatic / +250k small game / +150k plants-storage,uploaded package,Realized ecological capacity
+integration,synergies,0.08 fish-storage / 0.05 projectile-storage / 0.05 all-three,uploaded package,Superadditive return beyond direct energy access
+buffering,storage resource-shock buffer,0.40 × storage coverage,inherited,Diversification/stock buffer
+shocks,deer shock,"mean 50,000 years in integrated source; duration 250–750 years; 40–70% large-game loss",integration source differs from uploaded package,Durations applied fractionally inside macro steps after audit correction
+shocks,winter shock,"mean 20,000 years; duration 25–75 years; 20–45% channel loss",integration source choice,Durations applied fractionally
+discontinuity,localized structural event,"mean 25,000 years; 2–8% population footprint",uploaded package,Nearest camps to random center removed
+discontinuity,specialist clustering multiplier,2.0,uploaded package,Teaching chains more spatially correlated than random people
+discontinuity,rediscovery,allowed in full model,uploaded package,Absorbing-loss ablation disables it
+scope,specialist spatial representation,aggregate lineage-level chains,integration simplification,Masters/apprentices are not individually geolocated agents
+scope,technology diffusion,lineage-wide coverage from master supply,integration simplification,Not camp-local diffusion
+slack,central long-run N slack mean,0,new user-directed specification,N-like ecological margin fluctuates around zero rather than being fixed exactly at zero
+slack,stochastic N slack support,"Uniform[-0.025,+0.025]",new user-directed specification,Common environmental draw applied to baseline large-game support
+slack,central regime duration,"40 generations / 1,000 years",declared implementation,"Held constant within each regime; 500- and 2,500-year sensitivities run"
+slack,H instantaneous slack mapping,s_H = 0.05 + 0.95 s_N,energetic 20-versus-19 relation,H slack ranges 2.625% to 7.375% under central stochastic support
+buffering,slack-shock switching,technology conditional,new integration,Fish and projectile channels remain available when large-game slack is negative; storage restores 40% × coverage of the temporary game shortfall
+buffering,no-switch control,negative slack covaries across all accessible channels,matched ablation,Technology still raises normal capacity but cannot diversify the focal slack shock
+scope,random-slack correlation,common across paired lineages,identification choice,Isolates energetic cost; independent regional slack not modeled in central test

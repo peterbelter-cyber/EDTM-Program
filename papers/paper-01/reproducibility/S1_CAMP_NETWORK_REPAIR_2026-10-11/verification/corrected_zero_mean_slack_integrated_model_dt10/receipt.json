@@ -1,0 +1,22 @@
+{
+  "source": "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model_dt10.cpp",
+  "source_sha256": "266d70c5dce30409864ca7c395713cd507b1da89a7edf1e22b456fc9f45bbaae",
+  "harness_sha256": "f1125a99742455031211d287c9147833563a232bd95e3f98339bff1ef0b42703",
+  "compile_command": [
+    "g++",
+    "-std=c++17",
+    "-O2",
+    "-Wall",
+    "-Wextra",
+    "-DMODEL_SOURCE=\"/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model_dt10.cpp\"",
+    "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/verification/graph_invariants.cpp",
+    "-o",
+    "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/verification/corrected_zero_mean_slack_integrated_model_dt10/graph_invariants"
+  ],
+  "compile_exit_code": 0,
+  "exit_code": 0,
+  "passed": true,
+  "summary": "SUMMARY cases=8 failures=0 checks=4127877 mutations=17403 max_near_error=4.4408920985006262e-15 max_degree_error=1.0516032489249483e-12",
+  "source_sha256_after": "266d70c5dce30409864ca7c395713cd507b1da89a7edf1e22b456fc9f45bbaae",
+  "source_unchanged": true
+}

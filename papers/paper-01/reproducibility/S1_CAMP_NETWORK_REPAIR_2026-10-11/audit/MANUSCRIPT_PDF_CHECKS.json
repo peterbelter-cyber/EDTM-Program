@@ -1,0 +1,33 @@
+{
+  "pages": 100,
+  "changed_text_pages": [
+    85,
+    86,
+    92
+  ],
+  "updated_table_values_verified": true,
+  "figure_source_and_compiled_asset_match": true,
+  "pdf_sha256": "2b3cdb721dcc7ebc8c79a992450328076d01a5cf39a7fc42eb6879a40bb13e3d",
+  "tex_sha256": "ad53dc011ed505e091488701f7cc4f6de51f27d55171f87110b4fa68216f6a1f",
+  "metadata": {
+    "format": "PDF 1.5",
+    "title": "Energetic-Demographic Thresholds for Collective Intelligence: Cumulative Culture, Durable Specialization, and a Neanderthal Application",
+    "author": "Peter Belter",
+    "subject": "Energetic-Demographic Thresholds for Collective Intelligence; manuscript v2.91; S1 camp-network repair, 2026-10-11",
+    "keywords": "collective intelligence, cumulative culture, energetic-demographic thresholds, effective cultural population size, division of labor, Neanderthals, durable specialization",
+    "creator": "LaTeX with hyperref",
+    "producer": "pdfTeX-1.40.25",
+    "creationDate": "D:20261011183133+02'00'",
+    "modDate": "D:20261011183133+02'00'",
+    "trapped": "",
+    "encryption": null
+  },
+  "visual_inspection_pages": [
+    85,
+    86,
+    92
+  ],
+  "visual_inspection_passed": true,
+  "other_pages_text_unchanged": 97,
+  "latex_warning_and_unresolved_reference_count": 0
+}

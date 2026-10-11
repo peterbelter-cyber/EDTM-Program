@@ -1,0 +1,3024 @@
+{
+  "source": "S1 v1.7 camp_scale_zero_mean_slack, neighbor-cache repair only",
+  "settings_changed": [
+    "Removal no longer erases surviving-neighbor contributions at vacant cell"
+  ],
+  "seed_rule": "8800007 + 7919*rep; land+11, environment+1, both lineages+2",
+  "compiler": "c++ (Ubuntu 13.3.0-6ubuntu2~24.04) 13.3.0",
+  "platform": "Linux-6.18.44-x86_64-with-glibc2.39",
+  "workers": 6,
+  "elapsed_seconds": 41.37099740299982,
+  "compile": [
+    {
+      "command": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model.cpp",
+        "-o",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected"
+      ],
+      "source_sha256": "2a86c528afae51d6befc975257e249d9efba39d8dbffe4936dcc835483492b55",
+      "binary_sha256": "b59b1e8e612bf872936b276dcd9053e352ee5fbe3c89d0394e977c20ca953d67"
+    },
+    {
+      "command": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model_dt10.cpp",
+        "-o",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected_dt10"
+      ],
+      "source_sha256": "266d70c5dce30409864ca7c395713cd507b1da89a7edf1e22b456fc9f45bbaae",
+      "binary_sha256": "b6f3d0a141df4fbd0b76f80a05de67e6d69afc1e21a207a53f2d6dbdfbc4bc0f"
+    },
+    {
+      "command": [
+        "c++",
+        "-std=c++17",
+        "-O3",
+        "-DNDEBUG",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/source/zero_mean_slack_integrated_model_dt4.cpp",
+        "-o",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected_dt4"
+      ],
+      "source_sha256": "3024786aaece669a92d6ff9e59b05521c28fef483338d8d1251eaaeca945d54b",
+      "binary_sha256": "89cbc3d3ddd710cd624ca0381101a2df0e8e0fa225809f140d5d26ec36261ab2"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 30,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0030",
+        "output.csv",
+        "0",
+        "10",
+        "30",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.1995625340000515,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "bda4fece0cafca62a310e51de2ee611e98cfc5316f5e196acbb5f3f93d1b2fdc"
+    },
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.3379074180002135,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "8380dff337298633a6b71b672ada2c62136a0f318986f1f291ad1249d304b66d"
+    },
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 50,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0050",
+        "output.csv",
+        "0",
+        "10",
+        "50",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.36848171299971,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "f7fce89d106af01f6e67770b467be95a6c78304a624a5c34734ab6c74194005a"
+    },
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4221202849998917,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "274b021ea54ba59c1866e66d4debd1b87e971c0d8cbaddadf27982390e4bdee5"
+    },
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 20,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0020",
+        "output.csv",
+        "0",
+        "10",
+        "20",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.6102901939998446,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "413494c8da871d1563eed1366528ded17edd7c0dab49b760b50a82d9e8390947"
+    },
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 40,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0040",
+        "output.csv",
+        "0",
+        "10",
+        "40",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.9090833929999462,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "a32c7973d80c79953b8cd00fff908e37fc5584b51d1db132710229f328e8975d"
+    },
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 70,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0070",
+        "output.csv",
+        "0",
+        "10",
+        "70",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 1.9713575680002577,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "b9d9bfdd13bddfbc42bd5f4feda85a41ddbc08ee8151683478705a30ddbb88ac"
+    },
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 80,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0080",
+        "output.csv",
+        "0",
+        "10",
+        "80",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.0127572850001343,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "49c1121e41a4192ac4ebc9dea33437eedac45d1b19cb4cb9ddf678f12c3e4236"
+    },
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 90,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0090",
+        "output.csv",
+        "0",
+        "10",
+        "90",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.156521146999694,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "474cfe255b265abc489bd96e312186ad1a6f4e40f51ffd63b139985ff8ae610c"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.3259557599999425,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "1b295c4779417b1435962d15abdf3aa262af923cfc1c21aa152c44e2a24c303f"
+    },
+    {
+      "name": "STATIC_ZERO",
+      "count": 10,
+      "start": 60,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STATIC_ZERO_0060",
+        "output.csv",
+        "0",
+        "10",
+        "60",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.903779807999854,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "9efff81e96b9db0b0a47edf4351ebccf9528fc55c49d1db7e1a0ceac047db5c8"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.234789901000113,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "8e7d35ef7a92b3ae93a4580384b372fb9183faab6f35504785f96841852f9c6e"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 30,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0030",
+        "output.csv",
+        "0",
+        "10",
+        "30",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.1090676839999105,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "29fb13f9fd88431ad2728455813a2b2d495337c75a4dfa4ec244977ed5af96e9"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 20,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0020",
+        "output.csv",
+        "0",
+        "10",
+        "20",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4356054249997214,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "59878ae4919fd9822bb3dc93f2d2698cd6e2d1ec02efa1b241ed0cd4c6fa8444"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 40,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0040",
+        "output.csv",
+        "0",
+        "10",
+        "40",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4592851120000887,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "ad140c8077b363523cf105eaec4108d7be6e59f2f708674427c73396ef2f324e"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 50,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0050",
+        "output.csv",
+        "0",
+        "10",
+        "50",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.1343713209998896,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "c47a9d0ad3dd6d588e768c2261ab9578992b970adfb8bc22d0db26b618ea576a"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 60,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0060",
+        "output.csv",
+        "0",
+        "10",
+        "60",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.293259076999675,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "a92b60cc3fad36fd6764389dae8ddb06cbac640716a04657866669da35f4bebd"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 70,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0070",
+        "output.csv",
+        "0",
+        "10",
+        "70",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.5664349209996544,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "ed501e71e4024c822ec59e7d5063fb314a991791c87751a634d680d92bbd1e85"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 90,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0090",
+        "output.csv",
+        "0",
+        "10",
+        "90",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.1959899050002605,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "db071261c2b4148d7dea39e86cf0e42afdefcddbe03e377006af2afcb9fab931"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 80,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0080",
+        "output.csv",
+        "0",
+        "10",
+        "80",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.6366012989997216,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "378bbc598c4d1648e4a8e8a500989cea4a4f88cfb0dff09dbc236d78b47d4ec7"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 110,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0110",
+        "output.csv",
+        "0",
+        "10",
+        "110",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.165959667000152,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "c88447f355ba4f90a33f10f9ec249b11f1ff74ecc30275e068ace7f7d8bec498"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 100,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0100",
+        "output.csv",
+        "0",
+        "10",
+        "100",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4667459620000045,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "5d632afccdfe5826dd75f710ef34ae3c31dafc66e68e02171cb32d95a79f9149"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 120,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0120",
+        "output.csv",
+        "0",
+        "10",
+        "120",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.1231262259998402,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "42cc3d67f0f3ca5001788ff60e84b3cf8b2097a03dc98c4eedf716b528c36eea"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 130,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0130",
+        "output.csv",
+        "0",
+        "10",
+        "130",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.817236788000173,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "07579dfc04a3b337e46162b253d4664366165f4a2461ed95fdb4784fd6a2a147"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.3345600749998994,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "0bc94bd2054eff9c018a013abc395aadb912ae4c20856281d19ce3438a235dc4"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4516703979998056,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "b79196eb6d41976eadd770d0c516bdee9131b434970704ef639aae8369a26c81"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 30,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0030",
+        "output.csv",
+        "0",
+        "10",
+        "30",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.261687537999933,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "2ff1f75d8ff60269f4da01abfb3b913e8dc2f631aa547d0e8a44c9e3cbce43f6"
+    },
+    {
+      "name": "STOCH_1000",
+      "count": 10,
+      "start": 140,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_1000_0140",
+        "output.csv",
+        "0",
+        "10",
+        "140",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.88528540399966,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "973cd2d392d89613e31c9485f681a8b1e6aefcd7d10c7ed6b07e9b87935cbb16"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 20,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0020",
+        "output.csv",
+        "0",
+        "10",
+        "20",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4348921870000595,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "4e43655c285ce8825c09f691862e8fd5d2d6f4d475e3bbc26ec08c7c14c7316e"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 40,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0040",
+        "output.csv",
+        "0",
+        "10",
+        "40",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.3318535660000634,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "1eff6e86d9a353eb131ccead68873b06262d065df4746a61e358653b35e6e463"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 50,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0050",
+        "output.csv",
+        "0",
+        "10",
+        "50",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.3508951369999522,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "ae3405681d6e1432d19545480acc16479ce64bd10736e8949def7111d0fef067"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 60,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0060",
+        "output.csv",
+        "0",
+        "10",
+        "60",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.346154462999948,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "1e449f6cff61181be7a166a10e14bb760eee95f10b8f27660b66eb8710a5527c"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 90,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0090",
+        "output.csv",
+        "0",
+        "10",
+        "90",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.1979944209997484,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "f47a1dd5b6fb2ee8ccd25815805a1de4cde3c8db8174817058bc0e51ee182d8e"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 80,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0080",
+        "output.csv",
+        "0",
+        "10",
+        "80",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.700829562999843,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "5be0c9eb7452965fe6a0ff3386686f98eace4288ceae0a9959c62101871fdfeb"
+    },
+    {
+      "name": "STOCH_NOSW",
+      "count": 10,
+      "start": 70,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_switch",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOSW_0070",
+        "output.csv",
+        "0",
+        "10",
+        "70",
+        "0",
+        "stochastic_no_switch",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.863303762000214,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "fb37d6f592f44725cb2a68c99ee4d2ebf45fca759a7668b82b2e8c76bebcd3b7"
+    },
+    {
+      "name": "STOCH_500",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 20,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_500_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "20",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.331422606999695,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "6512f35fec362196ac78257c06aa96201a4509775de8ae491f201e619dbed21b"
+    },
+    {
+      "name": "STOCH_500",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 20,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_500_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "20",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.1420260749996487,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "7ed0f6203401984212b06a1a1800e8ba9312d329484eff7e98578ff8bf1f2a09"
+    },
+    {
+      "name": "STOCH_500",
+      "count": 10,
+      "start": 30,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 20,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_500_0030",
+        "output.csv",
+        "0",
+        "10",
+        "30",
+        "0",
+        "stochastic_zero_mean",
+        "20",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 1.992895148000116,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "9edf103794e99df79600ec9dce3e5afde7c74da62c320c4cf44d715b722352f2"
+    },
+    {
+      "name": "STOCH_500",
+      "count": 10,
+      "start": 20,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 20,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_500_0020",
+        "output.csv",
+        "0",
+        "10",
+        "20",
+        "0",
+        "stochastic_zero_mean",
+        "20",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.2900720849997924,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "dc4bfc71614dad4d12804c846f614e9f555d59d5f911cdf91c284ac295dba4c0"
+    },
+    {
+      "name": "STOCH_2500",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 100,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_2500_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "100",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.118210051999995,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "f3f8a3cb52563bcb6f292e3291ae18d88f574790930f1328646960cfc33b07ac"
+    },
+    {
+      "name": "STOCH_2500",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 100,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_2500_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "100",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4974603129999196,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "443b9400b71deeb9f6481c5affa8a1585d2ea3682f4915d7759e8b6a98f2f06a"
+    },
+    {
+      "name": "STOCH_2500",
+      "count": 10,
+      "start": 20,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 100,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_2500_0020",
+        "output.csv",
+        "0",
+        "10",
+        "20",
+        "0",
+        "stochastic_zero_mean",
+        "100",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.345440571999916,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "3ac70d60010c6c5359834ab4431abafe10886d9d6b4c1477fa9dd94f66889a36"
+    },
+    {
+      "name": "STOCH_NORESOURCE",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_resource",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NORESOURCE_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "stochastic_no_resource",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.0026321420000386,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "3d08e876a6b1cf1b4c4e8cf35b130ebbf8d82ced8eb96df18b2a43dcb175e304"
+    },
+    {
+      "name": "STOCH_2500",
+      "count": 10,
+      "start": 30,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 100,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_2500_0030",
+        "output.csv",
+        "0",
+        "10",
+        "30",
+        "0",
+        "stochastic_zero_mean",
+        "100",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.2793589240000074,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "00d927ed0621de275b339ddd8d669c48f72dda6e0495b3991aad4cc987ec36fd"
+    },
+    {
+      "name": "STOCH_NORESOURCE",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_resource",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NORESOURCE_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "stochastic_no_resource",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 1.9283249069999329,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "d9a77ddaa85759ff1172552de0a913c8a431b6e771379d24330979afafb2ab10"
+    },
+    {
+      "name": "STOCH_NORESOURCE",
+      "count": 10,
+      "start": 20,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_resource",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NORESOURCE_0020",
+        "output.csv",
+        "0",
+        "10",
+        "20",
+        "0",
+        "stochastic_no_resource",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.020873045999906,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "af9984127133c5f59d9f17b1f8d02ab1d83527968d678870928d87aab2eed430"
+    },
+    {
+      "name": "STOCH_NORESOURCE",
+      "count": 10,
+      "start": 30,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_resource",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NORESOURCE_0030",
+        "output.csv",
+        "0",
+        "10",
+        "30",
+        "0",
+        "stochastic_no_resource",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 1.8418789550000838,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "ea5657b9b61f4fb24de2151cd54f9568c0e32a73b5e5a52f441dde62c2adb0d0"
+    },
+    {
+      "name": "STOCH_NORESOURCE",
+      "count": 10,
+      "start": 40,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_resource",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NORESOURCE_0040",
+        "output.csv",
+        "0",
+        "10",
+        "40",
+        "0",
+        "stochastic_no_resource",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.192854675000035,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "6d0906d5b6b9e8ca5da25e73016e07a2d87d5a22fd7391314bbad20dd8623665"
+    },
+    {
+      "name": "STOCH_NORESOURCE",
+      "count": 10,
+      "start": 50,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_resource",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NORESOURCE_0050",
+        "output.csv",
+        "0",
+        "10",
+        "50",
+        "0",
+        "stochastic_no_resource",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 1.9118089029998373,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "ba8d6690a862aa64e1e848155c188e2eec20d8f9887a5087dea89f8e2d998582"
+    },
+    {
+      "name": "STOCH_NODISCONT",
+      "count": 10,
+      "start": 20,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_discontinuity",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NODISCONT_0020",
+        "output.csv",
+        "0",
+        "10",
+        "20",
+        "0",
+        "stochastic_no_discontinuity",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.020591372000126,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "66ee9422eda2754083fb501cb4b81268416d52dbe2fddecbb62b5babe376287f"
+    },
+    {
+      "name": "STOCH_NODISCONT",
+      "count": 10,
+      "start": 30,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_discontinuity",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NODISCONT_0030",
+        "output.csv",
+        "0",
+        "10",
+        "30",
+        "0",
+        "stochastic_no_discontinuity",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 3.9804395340001975,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "6b90486c735a1d22b2535ff2201bcfdb84376cf7b702851347687a0ad15d3923"
+    },
+    {
+      "name": "STOCH_NODISCONT",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_discontinuity",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NODISCONT_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "stochastic_no_discontinuity",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.7153950910001186,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "07d9327111201b373572174b7750e9446f49f5b8ae7522c6d8c8d23d87e6c203"
+    },
+    {
+      "name": "STOCH_NODISCONT",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_discontinuity",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NODISCONT_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "stochastic_no_discontinuity",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.739984462999928,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "0093fc9d8a95c0fc3f99f09a06e4043f9420130dbdce5a0921d8b5c40682f878"
+    },
+    {
+      "name": "STOCH_NODISCONT",
+      "count": 10,
+      "start": 40,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_discontinuity",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NODISCONT_0040",
+        "output.csv",
+        "0",
+        "10",
+        "40",
+        "0",
+        "stochastic_no_discontinuity",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.799211481999919,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "bb8337e788d9d0daf842f5c6a85525ce0a3858a7dc405fdb009b4f83f0f77e92"
+    },
+    {
+      "name": "STOCH_NODISCONT",
+      "count": 10,
+      "start": 50,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_no_discontinuity",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NODISCONT_0050",
+        "output.csv",
+        "0",
+        "10",
+        "50",
+        "0",
+        "stochastic_no_discontinuity",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.8186311729996305,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "a4a748c39b805640261a2b778cdd5cf8764831eb437f134b75b51de636d7bd1b"
+    },
+    {
+      "name": "STOCH_DT10",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "dt10",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected_dt10",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_DT10_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.3264949340000385,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "3b817837fef592fc90ab71d53eb72837992bea8088ac6bbbbcdc397422c95d4e"
+    },
+    {
+      "name": "STOCH_DT10",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "dt10",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected_dt10",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_DT10_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.606719047000297,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "c7b756fedcf7c7e1496300c60b9e19be64d99951a2859089ed54f6d0005ce1d3"
+    },
+    {
+      "name": "STOCH_NOP",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 1,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOP_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "1",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 3.213755742000103,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "26cc8c5418a3cb9c1b663c6f73a63a6da684104e5980c11213b8c288f652a1dd"
+    },
+    {
+      "name": "STOCH_NOP",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 1,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_NOP_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "1",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 3.319933045000198,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "d954a012fdd04183c9f41733faa1f3962e1657478e9272d4c0d91c9e7bf7fd71"
+    },
+    {
+      "name": "STOCH_DT10",
+      "count": 10,
+      "start": 20,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "dt10",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected_dt10",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_DT10_0020",
+        "output.csv",
+        "0",
+        "10",
+        "20",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4311990079995667,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "3b9ec17f003cfb98cd26b8f26ca248682a2819c6082298e99a8e54628c86fb9c"
+    },
+    {
+      "name": "STOCH_DT4",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "dt4",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected_dt4",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_DT4_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 3.163004518999969,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "29f984dfa419b5916aed38a74c8f8885e29c73a43a9d92eb49f494d9d7d52e52"
+    },
+    {
+      "name": "OFF005",
+      "count": 10,
+      "start": 0,
+      "slack": 0.005,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF005_0000",
+        "output.csv",
+        "0.005",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.8975105819999953,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "3352dbcb003fdff34668684fb9705edd2e630d08c8a8ebf7de3f1ea073422815"
+    },
+    {
+      "name": "OFF005",
+      "count": 10,
+      "start": 10,
+      "slack": 0.005,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF005_0010",
+        "output.csv",
+        "0.005",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.431177189999744,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "5a1584eec028caa8f1250b69ee1ece3a51b565755585bda14022587791175f93"
+    },
+    {
+      "name": "OFF005",
+      "count": 10,
+      "start": 20,
+      "slack": 0.005,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF005_0020",
+        "output.csv",
+        "0.005",
+        "10",
+        "20",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.79019617799986,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "aaa2eab4a36739ec0e25e3b4d84d5a14ad159465f0f2c1ccb76f0b6e605bcaae"
+    },
+    {
+      "name": "STOCH_DT4",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "dt4",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected_dt4",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/STOCH_DT4_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.378359627999998,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "bec8799ab35067ee22688b36860ae3e56c76dafac546f918e9d8bbd0762b13ed"
+    },
+    {
+      "name": "OFF010",
+      "count": 10,
+      "start": 0,
+      "slack": 0.01,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF010_0000",
+        "output.csv",
+        "0.01",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 3.720309898999858,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "72d4e6afef9d774b91c679479bc38190e79bc5f43e5a5a99b998c5a686ba551f"
+    },
+    {
+      "name": "OFF010",
+      "count": 10,
+      "start": 10,
+      "slack": 0.01,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF010_0010",
+        "output.csv",
+        "0.01",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.851704791999964,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "d7580cd1c7057a75b80812eb46c6014d99a9a9c25b5966eeeb79ba8ba92aec99"
+    },
+    {
+      "name": "OFF010",
+      "count": 10,
+      "start": 20,
+      "slack": 0.01,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF010_0020",
+        "output.csv",
+        "0.01",
+        "10",
+        "20",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 3.311968526000328,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "9e5ce16e220e61348522aac4a1ee034ff2790e7b05499c61de1da6395130387c"
+    },
+    {
+      "name": "OFF015",
+      "count": 10,
+      "start": 0,
+      "slack": 0.015,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF015_0000",
+        "output.csv",
+        "0.015",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 3.76669584199999,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "a5c4dd8c345d808dcbbc598344bdb733db6796007fbec1c703a237f57c7f45f1"
+    },
+    {
+      "name": "OFF015",
+      "count": 10,
+      "start": 10,
+      "slack": 0.015,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF015_0010",
+        "output.csv",
+        "0.015",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.13777256100002,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "2c963e718b9f226a9032e14b6299db7ba13f8429793a8b1d8262b33eefda1f8f"
+    },
+    {
+      "name": "OFF015",
+      "count": 10,
+      "start": 20,
+      "slack": 0.015,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF015_0020",
+        "output.csv",
+        "0.015",
+        "10",
+        "20",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.048387150000053,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "dd808333f552c46d488bebcf9c08dd990f2380cbeba1d2a95593f645e2a32f4e"
+    },
+    {
+      "name": "OFF020",
+      "count": 10,
+      "start": 0,
+      "slack": 0.02,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF020_0000",
+        "output.csv",
+        "0.02",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.593790894999984,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "0f5f161aa6f4affc12285964eb8bedf1e637d834488057f8266d36446c30f969"
+    },
+    {
+      "name": "OFF020",
+      "count": 10,
+      "start": 20,
+      "slack": 0.02,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF020_0020",
+        "output.csv",
+        "0.02",
+        "10",
+        "20",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 4.645942009999999,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "4fef03bae8167833c9bacf295cd0b8771c19dca625cd4c36ed98df9c04a8dbb7"
+    },
+    {
+      "name": "OFF020",
+      "count": 10,
+      "start": 10,
+      "slack": 0.02,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF020_0010",
+        "output.csv",
+        "0.02",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 5.180619103000026,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "2f48ccd73ecbdcb19b742839c742ad081b7256e1c1fcb0860c904a2c50e97792"
+    },
+    {
+      "name": "OFF025",
+      "count": 10,
+      "start": 0,
+      "slack": 0.025,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF025_0000",
+        "output.csv",
+        "0.025",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 5.69990900699986,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "73b1262f701fa3ecc71f367a285483d960b088f8ff982a6a9f89bbc0039eaa2b"
+    },
+    {
+      "name": "OFF025",
+      "count": 10,
+      "start": 10,
+      "slack": 0.025,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF025_0010",
+        "output.csv",
+        "0.025",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 5.575616981999701,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "f3065e9565c21987acd207dac4a12a7e82de315643081d4a515d01dbccd1b090"
+    },
+    {
+      "name": "TRAJECTORY_STATIC_SUMMARIES",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "trajectory_static",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/TRAJECTORY_STATIC_SUMMARIES_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "trajectory_static",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.256955812000342,
+      "stderr": "",
+      "trajectory_outputs": [
+        {
+          "file": "analysis/trajectory_static_10.csv",
+          "rows": 601,
+          "sha256": "0007ac3dea1e1dcca2773be5831ddbd972b5b4c4d3d5a9a3cfc2741a35d26e57"
+        },
+        {
+          "file": "analysis/trajectory_static_11.csv",
+          "rows": 601,
+          "sha256": "2cff47277c8646bdf33d7e6eb061000aaa1f6a6e379ba6211ff3b2801ce1ca9b"
+        },
+        {
+          "file": "analysis/trajectory_static_12.csv",
+          "rows": 601,
+          "sha256": "0209b0c4dd5dbe0dc71f6111d4a198adc6b07532219bd56f31c875ba8f7a9b7e"
+        },
+        {
+          "file": "analysis/trajectory_static_13.csv",
+          "rows": 601,
+          "sha256": "ccc8c344c42cc7fe622e514d2ecce55f9ee5721c858717c998486aa80c7654a4"
+        },
+        {
+          "file": "analysis/trajectory_static_14.csv",
+          "rows": 601,
+          "sha256": "002b4102e8769feb24fc90384d507322453c82842a45bfc928ff2f400b89f90b"
+        },
+        {
+          "file": "analysis/trajectory_static_15.csv",
+          "rows": 601,
+          "sha256": "2eae8dae80cdb7666541dfc03e39abc31687df4d32dd65f4fcd2060683b06cb3"
+        },
+        {
+          "file": "analysis/trajectory_static_16.csv",
+          "rows": 601,
+          "sha256": "c73d7638c0e47ea346a44b2b73b81359a478284d8c1df61d248c966a64d37c7a"
+        },
+        {
+          "file": "analysis/trajectory_static_17.csv",
+          "rows": 601,
+          "sha256": "f6d923fb4ff6ed8ce740eda575c0cd67cbaa56f0151645a029dbad1998706b28"
+        },
+        {
+          "file": "analysis/trajectory_static_18.csv",
+          "rows": 601,
+          "sha256": "08be7644b4309f77045e9b0d073062a4919a13aa141182e7d44c69ec43e9ee45"
+        },
+        {
+          "file": "analysis/trajectory_static_19.csv",
+          "rows": 601,
+          "sha256": "77cc8b733600c47032aaa1f52c071911367f0a1f584c7b66a42c66a123574b07"
+        }
+      ],
+      "output_sha256": "39af931d91f7c8f2b4a80d008a0bdd0705009298aeecd95551f751b337a0b8d6"
+    },
+    {
+      "name": "TRAJECTORY_STATIC_SUMMARIES",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "trajectory_static",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/TRAJECTORY_STATIC_SUMMARIES_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "trajectory_static",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.467934138000146,
+      "stderr": "",
+      "trajectory_outputs": [
+        {
+          "file": "analysis/trajectory_static_0.csv",
+          "rows": 601,
+          "sha256": "352a25c3c4a142d6d5d0fce2899401ca45f76eb6113d32a7d95c069714558c66"
+        },
+        {
+          "file": "analysis/trajectory_static_1.csv",
+          "rows": 601,
+          "sha256": "4c42a0752a0349a8f102a6b20e65e8860008a9c3daa947ca31174ac7fa70d5d8"
+        },
+        {
+          "file": "analysis/trajectory_static_2.csv",
+          "rows": 601,
+          "sha256": "34db29fd285342c9604bdb8bc06be10bea69d38c1b21aee38305beaa787ce659"
+        },
+        {
+          "file": "analysis/trajectory_static_3.csv",
+          "rows": 601,
+          "sha256": "e083b1ce693653f72a84753028b46c8369ed3d74ed35a9c94b28e70698601054"
+        },
+        {
+          "file": "analysis/trajectory_static_4.csv",
+          "rows": 601,
+          "sha256": "6759db4caee30787eeffbaaaf45713283b19007e53f83e9b2e506da3ccccf9d5"
+        },
+        {
+          "file": "analysis/trajectory_static_5.csv",
+          "rows": 601,
+          "sha256": "3fb074a7817a36e7c45acc165d974340c09b7a51a6a3a578f950fd6fa82936d4"
+        },
+        {
+          "file": "analysis/trajectory_static_6.csv",
+          "rows": 601,
+          "sha256": "626a6cec25f98d7146b7b4b1f9a3240c3d89f1f6d7426689dae4358ae1f6ca37"
+        },
+        {
+          "file": "analysis/trajectory_static_7.csv",
+          "rows": 601,
+          "sha256": "54704b02bcc68c7ff2e7af50e28ca5348de1b3dd5bcfecebee3f57cdb88ed7bb"
+        },
+        {
+          "file": "analysis/trajectory_static_8.csv",
+          "rows": 601,
+          "sha256": "56a3177cc662f00e674059810d53b2b23a73ccc5d17d7fef6824f9346b9324f8"
+        },
+        {
+          "file": "analysis/trajectory_static_9.csv",
+          "rows": 601,
+          "sha256": "2dfa1da0bb135fc3e6efae112706b06309e756d00f84e5585e22bc13ff3299d6"
+        }
+      ],
+      "output_sha256": "9e14c7293d5968de05abe6175216b9930195657009c149004bf21dbe5be3ec46"
+    },
+    {
+      "name": "REPLAY_A",
+      "count": 1,
+      "start": 888,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/REPLAY_A_0888",
+        "output.csv",
+        "0",
+        "1",
+        "888",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 0.24577605700005734,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "1b86c68d985dce288b56557dd8093a888553944d2df2d50990fde8ede8819793"
+    },
+    {
+      "name": "REPLAY_B",
+      "count": 1,
+      "start": 888,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/REPLAY_B_0888",
+        "output.csv",
+        "0",
+        "1",
+        "888",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 0.21976043199993,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "1b86c68d985dce288b56557dd8093a888553944d2df2d50990fde8ede8819793"
+    },
+    {
+      "name": "OFF030",
+      "count": 10,
+      "start": 0,
+      "slack": 0.03,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF030_0000",
+        "output.csv",
+        "0.03",
+        "10",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 6.430636968999806,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "7f605debde9fcec5ba107b4fe806c8e691b2b3c161b7b758f452d99707c0f7a7"
+    },
+    {
+      "name": "NEW_STATIC_AUDIT",
+      "count": 1,
+      "start": 777,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "static_zero",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/NEW_STATIC_AUDIT_0777",
+        "output.csv",
+        "0",
+        "1",
+        "777",
+        "0",
+        "static_zero",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 0.34359771600020395,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "f3d42e09a6ced060a886fe82991bcd5b95ed4db104f3aa9951ccffc2e11597d9"
+    },
+    {
+      "name": "smoke",
+      "count": 1,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/smoke_0000",
+        "output.csv",
+        "0",
+        "1",
+        "0",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 0.22585579199994754,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "1b0be4a9108523a28300c2759f8985f1afeea54de935a0806f14b4ec1a0a3470"
+    },
+    {
+      "name": "TRAJECTORY_STOCHASTIC_SUMMARIES",
+      "count": 10,
+      "start": 0,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "trajectory_stochastic",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/TRAJECTORY_STOCHASTIC_SUMMARIES_0000",
+        "output.csv",
+        "0",
+        "10",
+        "0",
+        "0",
+        "trajectory_stochastic",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4926890059996367,
+      "stderr": "",
+      "trajectory_outputs": [
+        {
+          "file": "analysis/trajectory_stochastic_0.csv",
+          "rows": 601,
+          "sha256": "7193f4e85031142d26a86ac945a45ab8538d9519ecf54e3f388b6b7b5a033170"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_1.csv",
+          "rows": 601,
+          "sha256": "165f9e239a040f719f108293d46181978eaae053741f571eb869a88fd3460a59"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_2.csv",
+          "rows": 601,
+          "sha256": "23d9161a7741f80a3982a9cc8e77b29aab82633307887ae511edd99268ade8fd"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_3.csv",
+          "rows": 601,
+          "sha256": "5d596c4a5c588bffc9e67462784a0ec2a5af1a982b26c7cabea06fc2151d8580"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_4.csv",
+          "rows": 601,
+          "sha256": "33f72bb6b92713c9f481c0daaa74504c32d6a4e99c44bad46f627601010e6be4"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_5.csv",
+          "rows": 601,
+          "sha256": "1caba439c6d753361807b5480e6d99e868c05da83cb354575cbb108c4b016107"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_6.csv",
+          "rows": 601,
+          "sha256": "8105fcdbf6deaacff2abf39415392b541a483ba9d79e85c71e940c17e64ad504"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_7.csv",
+          "rows": 601,
+          "sha256": "de1396b403569a5617276ae35e79b48886319bcac40e861233cafc82c17ebfd7"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_8.csv",
+          "rows": 601,
+          "sha256": "9e86190be4bb8ef13c7a885b6591714163edd31026c5c021c465b539c0a6d0d6"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_9.csv",
+          "rows": 601,
+          "sha256": "754bd4b8b7856749f111ba4357f9eddac203fb9c7eee4f56fe1aea345b4b3669"
+        }
+      ],
+      "output_sha256": "96d6e4d4dfd28dbf288505f7cd004346fe1cc9eeaf2be8066553f0d265051db7"
+    },
+    {
+      "name": "TRAJECTORY_STOCHASTIC_SUMMARIES",
+      "count": 10,
+      "start": 10,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "trajectory_stochastic",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/TRAJECTORY_STOCHASTIC_SUMMARIES_0010",
+        "output.csv",
+        "0",
+        "10",
+        "10",
+        "0",
+        "trajectory_stochastic",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.4157502769999155,
+      "stderr": "",
+      "trajectory_outputs": [
+        {
+          "file": "analysis/trajectory_stochastic_10.csv",
+          "rows": 601,
+          "sha256": "7466cb0a5da633a3d274910a971fdb412225f78b265b915008663615727c2fed"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_11.csv",
+          "rows": 601,
+          "sha256": "36d599bd8eaa042c6727fa86cfd526058f79b75ec87d92d0ebeff7f85421daf0"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_12.csv",
+          "rows": 601,
+          "sha256": "b530a9d6d0bc4f5cb19b55f7d1ee3f638021226234f341d3a177d40135d6e4e2"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_13.csv",
+          "rows": 601,
+          "sha256": "e9f9d78e7a29cbcf175871d2c6674917dfcea713bcfed05540d93714defe2c20"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_14.csv",
+          "rows": 601,
+          "sha256": "48997f6b7324efd88da22a9d5266cf847d51b6db7baec239555b2ce188e84a75"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_15.csv",
+          "rows": 601,
+          "sha256": "6954ec0e51263e95c3fd6350cf372d7862c8b72d4c0fd16120609302ca190b0b"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_16.csv",
+          "rows": 601,
+          "sha256": "f75c34a937aacfb7a8f61c9ec26313f77cc48802540e44056cc6dd27f1cfd86a"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_17.csv",
+          "rows": 601,
+          "sha256": "54b7490b90f0bb3d7b1edec37710006219b5838ee98565e5e7d2936e1cf34761"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_18.csv",
+          "rows": 601,
+          "sha256": "14292cfdf47242c75f980abbfa315e0a46748a3ddcc0efac37374f8398872e7a"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_19.csv",
+          "rows": 601,
+          "sha256": "2ad935241368a9f2d76b9b84faa39099c79047a45d4153c01f7bf87c762e7776"
+        }
+      ],
+      "output_sha256": "16a948e3223443ba336f0be6cb782936213e227ed860c3f2796e67d7c182e2b4"
+    },
+    {
+      "name": "OFF030",
+      "count": 10,
+      "start": 10,
+      "slack": 0.03,
+      "no_penalty": 0,
+      "scenario": "stochastic_zero_mean",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/OFF030_0010",
+        "output.csv",
+        "0.03",
+        "10",
+        "10",
+        "0",
+        "stochastic_zero_mean",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 6.046341196999947,
+      "stderr": "",
+      "trajectory_outputs": [],
+      "output_sha256": "65ceeddd98e809db57467e2dbe5c6180e875c8aee21062680072d2c03bb8b99c"
+    },
+    {
+      "name": "TRAJECTORY_STOCHASTIC_SUMMARIES",
+      "count": 10,
+      "start": 20,
+      "slack": 0,
+      "no_penalty": 0,
+      "scenario": "trajectory_stochastic",
+      "regime_generations": 40,
+      "kind": "main",
+      "command": [
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/bin/s1_corrected",
+        "/workspace/scratch/b85d6cd138ba/s1_repair_20261011/work/TRAJECTORY_STOCHASTIC_SUMMARIES_0020",
+        "output.csv",
+        "0",
+        "10",
+        "20",
+        "0",
+        "trajectory_stochastic",
+        "40",
+        ".025"
+      ],
+      "returncode": 0,
+      "seconds": 2.5454676270001073,
+      "stderr": "",
+      "trajectory_outputs": [
+        {
+          "file": "analysis/trajectory_stochastic_20.csv",
+          "rows": 601,
+          "sha256": "077e632166aa9ab906b5960dff9eaf8200def8a077c783a30d645cbfbc990a87"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_21.csv",
+          "rows": 601,
+          "sha256": "a9eb2610f91dc59452aa7f16403522c66effc2fff2b9dc3176a2f1872dc5b78b"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_22.csv",
+          "rows": 601,
+          "sha256": "93cc39ee8b5c2ba29390150dc61f25d37c6e8351b2ee763dc640a8ec2c60613c"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_23.csv",
+          "rows": 601,
+          "sha256": "2c03502b94861058afe114670bb67e3a6e84c8cfb26d6430d4213a16486dc99b"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_24.csv",
+          "rows": 601,
+          "sha256": "25b13ee6df65007c827a4137f2e7070be2095c0df718bf818481457a8bcee63c"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_25.csv",
+          "rows": 601,
+          "sha256": "1527114397b97e08f291da48fae9abb1449e5eba145c022482855cfe3773fee6"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_26.csv",
+          "rows": 601,
+          "sha256": "35d6cb3a94084a683839186145658a49ae4cf1d0c512e7b4fb992a8f332717fa"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_27.csv",
+          "rows": 601,
+          "sha256": "1ce358ec008f0fccedca151e5b4c92a3b6fb0f002683c776db5d7f076dc5cdc1"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_28.csv",
+          "rows": 601,
+          "sha256": "2702eaae0abf0d750e894682a5a236d5d7c4737ff29fe5a261880eb0a317e759"
+        },
+        {
+          "file": "analysis/trajectory_stochastic_29.csv",
+          "rows": 601,
+          "sha256": "c486bbf2d4beac2af37c8bd3cd4f54f90fbafe1041f9bf0ce2947b56e443bd54"
+        }
+      ],
+      "output_sha256": "8f67412bec8a3ac24727dadc4ccae1eceeebf153b5d9c1acf5f04e66ce198775"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "raw/STATIC_ZERO.csv",
+      "rows": 100,
+      "sha256": "029fc41a0bb51c5ce148a768705c740a4da421b552527c3d748361b15b96e07d"
+    },
+    {
+      "file": "raw/STOCH_1000.csv",
+      "rows": 150,
+      "sha256": "516d7dff9beaaa5fd0000ed119576876fc4cf516fbff08cbeea22e55d6f685a7"
+    },
+    {
+      "file": "raw/STOCH_NOSW.csv",
+      "rows": 100,
+      "sha256": "c6339e62f2d768d47428ffb8768a2b0b790246ad130b36119fe660f296784cdb"
+    },
+    {
+      "file": "raw/STOCH_500.csv",
+      "rows": 40,
+      "sha256": "9530b4d7b3fa97e370024da98bd315a9295f4b8e953b1900d25f2dfd0f769b69"
+    },
+    {
+      "file": "raw/STOCH_2500.csv",
+      "rows": 40,
+      "sha256": "42612ea880a45976bf9555ccc9669d1cb0d672507f6555bf44bc615141aa9194"
+    },
+    {
+      "file": "raw/STOCH_NORESOURCE.csv",
+      "rows": 60,
+      "sha256": "2cdc0035e4f1b256485534b7a3b54682d80dcd8d5445fde4b684581751ef749c"
+    },
+    {
+      "file": "raw/STOCH_NODISCONT.csv",
+      "rows": 60,
+      "sha256": "13ac8b222dd615122b7ad1a803d914b2e4736614c5741bee8babf6c42a067210"
+    },
+    {
+      "file": "raw/STOCH_NOP.csv",
+      "rows": 20,
+      "sha256": "008cabe1c493dd3ffb27e2729fe2b1b93e611f6241fd87fcd9efb4a1115ea363"
+    },
+    {
+      "file": "raw/STOCH_DT10.csv",
+      "rows": 30,
+      "sha256": "5ebfd353beea6464daca3861727a20fe816c52d23a75a05724dc9e604d72805c"
+    },
+    {
+      "file": "raw/STOCH_DT4.csv",
+      "rows": 20,
+      "sha256": "db0281294d0cdf399ca424240c2acb7b31f54135814ffa84e43425b1771bbbaf"
+    },
+    {
+      "file": "raw/OFF005.csv",
+      "rows": 30,
+      "sha256": "5398a3305295e7cbd6abab660440f72c21bbf0644e7c811900d0ef5b5bb70e98"
+    },
+    {
+      "file": "raw/OFF010.csv",
+      "rows": 30,
+      "sha256": "75a82c157bb7d55ebe96d8f7576dd0423a1e2c11ffb2c450c5df958c221d59be"
+    },
+    {
+      "file": "raw/OFF015.csv",
+      "rows": 30,
+      "sha256": "caa2026294dfa175c5b1a290d4aa743a8a02f6fc39b5cd6fe41970090c476c50"
+    },
+    {
+      "file": "raw/OFF020.csv",
+      "rows": 30,
+      "sha256": "9e4ac9c69ab58a25584c9cd0ab756ea2504bd4963864ef52be8fe434dce58dcb"
+    },
+    {
+      "file": "raw/OFF025.csv",
+      "rows": 20,
+      "sha256": "e0798381f2b88e33e6eb6b8c94443a884f1dbe003173070cf3e59af93aed3467"
+    },
+    {
+      "file": "raw/OFF030.csv",
+      "rows": 20,
+      "sha256": "b8b116cd986019c6e026ac5404939c542321a76b36db8cd90f48c61d26eaeb89"
+    },
+    {
+      "file": "raw/TRAJECTORY_STATIC_SUMMARIES.csv",
+      "rows": 20,
+      "sha256": "ade7ad93d6e3bab2783d7c41e1d62d41d40b2707ad917d101d4dc7c8cf3d3e67"
+    },
+    {
+      "file": "raw/TRAJECTORY_STOCHASTIC_SUMMARIES.csv",
+      "rows": 30,
+      "sha256": "7bf1dae67a81dcd98d9824115d0aa802997092cbfeecfddc2670184a8f7e2042"
+    },
+    {
+      "file": "raw/REPLAY_A.csv",
+      "rows": 1,
+      "sha256": "33597248491b1105c81412d28b52fdea4181141277495c3d27add8daa6e718d9"
+    },
+    {
+      "file": "raw/REPLAY_B.csv",
+      "rows": 1,
+      "sha256": "33597248491b1105c81412d28b52fdea4181141277495c3d27add8daa6e718d9"
+    },
+    {
+      "file": "raw/NEW_STATIC_AUDIT.csv",
+      "rows": 1,
+      "sha256": "a49761c3bb7f94d21150bd94fe371956cdb6be3f1e8cb6bb560638333ffb8410"
+    },
+    {
+      "file": "raw/smoke.csv",
+      "rows": 1,
+      "sha256": "5f69498e613f720533d8e06d913ca7dc12a1326e004905c36b2917d193d70d44"
+    }
+  ],
+  "paired_histories_executed": 834,
+  "deterministic_replay": "PASS",
+  "trajectory_outputs": [
+    {
+      "file": "analysis/trajectory_static_10.csv",
+      "rows": 601,
+      "sha256": "0007ac3dea1e1dcca2773be5831ddbd972b5b4c4d3d5a9a3cfc2741a35d26e57"
+    },
+    {
+      "file": "analysis/trajectory_static_11.csv",
+      "rows": 601,
+      "sha256": "2cff47277c8646bdf33d7e6eb061000aaa1f6a6e379ba6211ff3b2801ce1ca9b"
+    },
+    {
+      "file": "analysis/trajectory_static_12.csv",
+      "rows": 601,
+      "sha256": "0209b0c4dd5dbe0dc71f6111d4a198adc6b07532219bd56f31c875ba8f7a9b7e"
+    },
+    {
+      "file": "analysis/trajectory_static_13.csv",
+      "rows": 601,
+      "sha256": "ccc8c344c42cc7fe622e514d2ecce55f9ee5721c858717c998486aa80c7654a4"
+    },
+    {
+      "file": "analysis/trajectory_static_14.csv",
+      "rows": 601,
+      "sha256": "002b4102e8769feb24fc90384d507322453c82842a45bfc928ff2f400b89f90b"
+    },
+    {
+      "file": "analysis/trajectory_static_15.csv",
+      "rows": 601,
+      "sha256": "2eae8dae80cdb7666541dfc03e39abc31687df4d32dd65f4fcd2060683b06cb3"
+    },
+    {
+      "file": "analysis/trajectory_static_16.csv",
+      "rows": 601,
+      "sha256": "c73d7638c0e47ea346a44b2b73b81359a478284d8c1df61d248c966a64d37c7a"
+    },
+    {
+      "file": "analysis/trajectory_static_17.csv",
+      "rows": 601,
+      "sha256": "f6d923fb4ff6ed8ce740eda575c0cd67cbaa56f0151645a029dbad1998706b28"
+    },
+    {
+      "file": "analysis/trajectory_static_18.csv",
+      "rows": 601,
+      "sha256": "08be7644b4309f77045e9b0d073062a4919a13aa141182e7d44c69ec43e9ee45"
+    },
+    {
+      "file": "analysis/trajectory_static_19.csv",
+      "rows": 601,
+      "sha256": "77cc8b733600c47032aaa1f52c071911367f0a1f584c7b66a42c66a123574b07"
+    },
+    {
+      "file": "analysis/trajectory_static_0.csv",
+      "rows": 601,
+      "sha256": "352a25c3c4a142d6d5d0fce2899401ca45f76eb6113d32a7d95c069714558c66"
+    },
+    {
+      "file": "analysis/trajectory_static_1.csv",
+      "rows": 601,
+      "sha256": "4c42a0752a0349a8f102a6b20e65e8860008a9c3daa947ca31174ac7fa70d5d8"
+    },
+    {
+      "file": "analysis/trajectory_static_2.csv",
+      "rows": 601,
+      "sha256": "34db29fd285342c9604bdb8bc06be10bea69d38c1b21aee38305beaa787ce659"
+    },
+    {
+      "file": "analysis/trajectory_static_3.csv",
+      "rows": 601,
+      "sha256": "e083b1ce693653f72a84753028b46c8369ed3d74ed35a9c94b28e70698601054"
+    },
+    {
+      "file": "analysis/trajectory_static_4.csv",
+      "rows": 601,
+      "sha256": "6759db4caee30787eeffbaaaf45713283b19007e53f83e9b2e506da3ccccf9d5"
+    },
+    {
+      "file": "analysis/trajectory_static_5.csv",
+      "rows": 601,
+      "sha256": "3fb074a7817a36e7c45acc165d974340c09b7a51a6a3a578f950fd6fa82936d4"
+    },
+    {
+      "file": "analysis/trajectory_static_6.csv",
+      "rows": 601,
+      "sha256": "626a6cec25f98d7146b7b4b1f9a3240c3d89f1f6d7426689dae4358ae1f6ca37"
+    },
+    {
+      "file": "analysis/trajectory_static_7.csv",
+      "rows": 601,
+      "sha256": "54704b02bcc68c7ff2e7af50e28ca5348de1b3dd5bcfecebee3f57cdb88ed7bb"
+    },
+    {
+      "file": "analysis/trajectory_static_8.csv",
+      "rows": 601,
+      "sha256": "56a3177cc662f00e674059810d53b2b23a73ccc5d17d7fef6824f9346b9324f8"
+    },
+    {
+      "file": "analysis/trajectory_static_9.csv",
+      "rows": 601,
+      "sha256": "2dfa1da0bb135fc3e6efae112706b06309e756d00f84e5585e22bc13ff3299d6"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_0.csv",
+      "rows": 601,
+      "sha256": "7193f4e85031142d26a86ac945a45ab8538d9519ecf54e3f388b6b7b5a033170"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_1.csv",
+      "rows": 601,
+      "sha256": "165f9e239a040f719f108293d46181978eaae053741f571eb869a88fd3460a59"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_2.csv",
+      "rows": 601,
+      "sha256": "23d9161a7741f80a3982a9cc8e77b29aab82633307887ae511edd99268ade8fd"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_3.csv",
+      "rows": 601,
+      "sha256": "5d596c4a5c588bffc9e67462784a0ec2a5af1a982b26c7cabea06fc2151d8580"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_4.csv",
+      "rows": 601,
+      "sha256": "33f72bb6b92713c9f481c0daaa74504c32d6a4e99c44bad46f627601010e6be4"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_5.csv",
+      "rows": 601,
+      "sha256": "1caba439c6d753361807b5480e6d99e868c05da83cb354575cbb108c4b016107"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_6.csv",
+      "rows": 601,
+      "sha256": "8105fcdbf6deaacff2abf39415392b541a483ba9d79e85c71e940c17e64ad504"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_7.csv",
+      "rows": 601,
+      "sha256": "de1396b403569a5617276ae35e79b48886319bcac40e861233cafc82c17ebfd7"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_8.csv",
+      "rows": 601,
+      "sha256": "9e86190be4bb8ef13c7a885b6591714163edd31026c5c021c465b539c0a6d0d6"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_9.csv",
+      "rows": 601,
+      "sha256": "754bd4b8b7856749f111ba4357f9eddac203fb9c7eee4f56fe1aea345b4b3669"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_10.csv",
+      "rows": 601,
+      "sha256": "7466cb0a5da633a3d274910a971fdb412225f78b265b915008663615727c2fed"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_11.csv",
+      "rows": 601,
+      "sha256": "36d599bd8eaa042c6727fa86cfd526058f79b75ec87d92d0ebeff7f85421daf0"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_12.csv",
+      "rows": 601,
+      "sha256": "b530a9d6d0bc4f5cb19b55f7d1ee3f638021226234f341d3a177d40135d6e4e2"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_13.csv",
+      "rows": 601,
+      "sha256": "e9f9d78e7a29cbcf175871d2c6674917dfcea713bcfed05540d93714defe2c20"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_14.csv",
+      "rows": 601,
+      "sha256": "48997f6b7324efd88da22a9d5266cf847d51b6db7baec239555b2ce188e84a75"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_15.csv",
+      "rows": 601,
+      "sha256": "6954ec0e51263e95c3fd6350cf372d7862c8b72d4c0fd16120609302ca190b0b"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_16.csv",
+      "rows": 601,
+      "sha256": "f75c34a937aacfb7a8f61c9ec26313f77cc48802540e44056cc6dd27f1cfd86a"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_17.csv",
+      "rows": 601,
+      "sha256": "54b7490b90f0bb3d7b1edec37710006219b5838ee98565e5e7d2936e1cf34761"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_18.csv",
+      "rows": 601,
+      "sha256": "14292cfdf47242c75f980abbfa315e0a46748a3ddcc0efac37374f8398872e7a"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_19.csv",
+      "rows": 601,
+      "sha256": "2ad935241368a9f2d76b9b84faa39099c79047a45d4153c01f7bf87c762e7776"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_20.csv",
+      "rows": 601,
+      "sha256": "077e632166aa9ab906b5960dff9eaf8200def8a077c783a30d645cbfbc990a87"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_21.csv",
+      "rows": 601,
+      "sha256": "a9eb2610f91dc59452aa7f16403522c66effc2fff2b9dc3176a2f1872dc5b78b"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_22.csv",
+      "rows": 601,
+      "sha256": "93cc39ee8b5c2ba29390150dc61f25d37c6e8351b2ee763dc640a8ec2c60613c"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_23.csv",
+      "rows": 601,
+      "sha256": "2c03502b94861058afe114670bb67e3a6e84c8cfb26d6430d4213a16486dc99b"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_24.csv",
+      "rows": 601,
+      "sha256": "25b13ee6df65007c827a4137f2e7070be2095c0df718bf818481457a8bcee63c"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_25.csv",
+      "rows": 601,
+      "sha256": "1527114397b97e08f291da48fae9abb1449e5eba145c022482855cfe3773fee6"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_26.csv",
+      "rows": 601,
+      "sha256": "35d6cb3a94084a683839186145658a49ae4cf1d0c512e7b4fb992a8f332717fa"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_27.csv",
+      "rows": 601,
+      "sha256": "1ce358ec008f0fccedca151e5b4c92a3b6fb0f002683c776db5d7f076dc5cdc1"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_28.csv",
+      "rows": 601,
+      "sha256": "2702eaae0abf0d750e894682a5a236d5d7c4737ff29fe5a261880eb0a317e759"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_29.csv",
+      "rows": 601,
+      "sha256": "c486bbf2d4beac2af37c8bd3cd4f54f90fbafe1041f9bf0ce2947b56e443bd54"
+    }
+  ]
+}

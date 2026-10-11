@@ -1,0 +1,291 @@
+{
+  "checks": [
+    {
+      "check": "STATIC_ZERO replicate IDs",
+      "passed": true,
+      "detail": "100 rows; expected 100; IDs 0..99"
+    },
+    {
+      "check": "STATIC_ZERO finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STATIC_ZERO stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "STOCH_1000 replicate IDs",
+      "passed": true,
+      "detail": "150 rows; expected 150; IDs 0..149"
+    },
+    {
+      "check": "STOCH_1000 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STOCH_1000 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "STOCH_NOSW replicate IDs",
+      "passed": true,
+      "detail": "100 rows; expected 100; IDs 0..99"
+    },
+    {
+      "check": "STOCH_NOSW finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STOCH_NOSW stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "STOCH_500 replicate IDs",
+      "passed": true,
+      "detail": "40 rows; expected 40; IDs 0..39"
+    },
+    {
+      "check": "STOCH_500 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STOCH_500 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "STOCH_2500 replicate IDs",
+      "passed": true,
+      "detail": "40 rows; expected 40; IDs 0..39"
+    },
+    {
+      "check": "STOCH_2500 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STOCH_2500 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "STOCH_NORESOURCE replicate IDs",
+      "passed": true,
+      "detail": "60 rows; expected 60; IDs 0..59"
+    },
+    {
+      "check": "STOCH_NORESOURCE finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STOCH_NORESOURCE stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "STOCH_NODISCONT replicate IDs",
+      "passed": true,
+      "detail": "60 rows; expected 60; IDs 0..59"
+    },
+    {
+      "check": "STOCH_NODISCONT finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STOCH_NODISCONT stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "STOCH_NOP replicate IDs",
+      "passed": true,
+      "detail": "20 rows; expected 20; IDs 0..19"
+    },
+    {
+      "check": "STOCH_NOP finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STOCH_NOP stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "STOCH_DT10 replicate IDs",
+      "passed": true,
+      "detail": "30 rows; expected 30; IDs 0..29"
+    },
+    {
+      "check": "STOCH_DT10 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STOCH_DT10 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "STOCH_DT4 replicate IDs",
+      "passed": true,
+      "detail": "20 rows; expected 20; IDs 0..19"
+    },
+    {
+      "check": "STOCH_DT4 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "STOCH_DT4 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "OFF005 replicate IDs",
+      "passed": true,
+      "detail": "30 rows; expected 30; IDs 0..29"
+    },
+    {
+      "check": "OFF005 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "OFF005 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "OFF010 replicate IDs",
+      "passed": true,
+      "detail": "30 rows; expected 30; IDs 0..29"
+    },
+    {
+      "check": "OFF010 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "OFF010 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "OFF015 replicate IDs",
+      "passed": true,
+      "detail": "30 rows; expected 30; IDs 0..29"
+    },
+    {
+      "check": "OFF015 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "OFF015 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "OFF020 replicate IDs",
+      "passed": true,
+      "detail": "30 rows; expected 30; IDs 0..29"
+    },
+    {
+      "check": "OFF020 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "OFF020 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "OFF025 replicate IDs",
+      "passed": true,
+      "detail": "20 rows; expected 20; IDs 0..19"
+    },
+    {
+      "check": "OFF025 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "OFF025 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "OFF030 replicate IDs",
+      "passed": true,
+      "detail": "20 rows; expected 20; IDs 0..19"
+    },
+    {
+      "check": "OFF030 finite numeric output",
+      "passed": true,
+      "detail": "All numeric fields checked"
+    },
+    {
+      "check": "OFF030 stage nesting",
+      "passed": true,
+      "detail": "Positive retained coverage requires prior invention and support"
+    },
+    {
+      "check": "static trajectory endpoint-summary agreement",
+      "passed": true,
+      "detail": "All numeric fields for first20 endpoints; only scenario label differs"
+    },
+    {
+      "check": "static printed trajectory endpoint precision",
+      "passed": true,
+      "detail": "max relative discrepancy=4.7350363e-06;6-significant-digit source output"
+    },
+    {
+      "check": "stochastic trajectory endpoint-summary agreement",
+      "passed": true,
+      "detail": "All numeric fields for first30 endpoints; only scenario label differs"
+    },
+    {
+      "check": "stochastic printed trajectory endpoint precision",
+      "passed": true,
+      "detail": "max relative discrepancy=4.0446659e-06;6-significant-digit source output"
+    },
+    {
+      "check": "Corrected deterministic replay",
+      "passed": true,
+      "detail": "ID 888; SHA256 33597248491b1105c81412d28b52fdea4181141277495c3d27add8daa6e718d9 / 33597248491b1105c81412d28b52fdea4181141277495c3d27add8daa6e718d9"
+    },
+    {
+      "check": "No-penalty paired symmetry",
+      "passed": true,
+      "detail": "All23 matched H_/N_ fields across20 pairs"
+    },
+    {
+      "check": "Graph invariants and tested-source identity",
+      "passed": true,
+      "detail": "Independent verification receipt; current hashes match tested sources"
+    },
+    {
+      "check": "Corrected smoke is central replicate 0",
+      "passed": true,
+      "detail": "Exact values; ignore single-row dtype inference"
+    }
+  ],
+  "passed": true,
+  "result_status": {
+    "central_N_below_start": 1.0,
+    "central_mean_dynamic_N_slack": 5.3317948128513646e-05,
+    "central_fraction_negative_slack": 0.5001999999999934
+  },
+  "stats_preserved": "Original classifiers, arithmetic means/medians, paired-ratio geometric mean, Wilson z1.96,12000 bootstrap samples and original seeds"
+}

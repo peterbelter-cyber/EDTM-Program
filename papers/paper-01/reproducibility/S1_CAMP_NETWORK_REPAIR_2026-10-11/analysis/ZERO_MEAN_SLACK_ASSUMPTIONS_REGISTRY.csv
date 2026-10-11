@@ -1,0 +1,15 @@
+category,parameter,central_value,provenance,interpretation_or_limit
+repair,neighbor cache,retain surviving-neighbor contributions on camp removal,"source/zero_mean_slack_integrated_model*.cpp, Pop::remove",No other model setting changed
+time,horizon,12000 generations;25 years/generation,struct P,300000 years
+time,macro and specialist steps,dt20 generations /100 specialist steps,struct P,500-year macro and5-year specialist update; dt10/4 diagnostics use50/20 substeps
+initial,census and camps,19988 people;1052 camps;19 per camp,struct P,Both populations start identically on matched landscapes
+energetics,cost ratio,20/19,struct P,No-penalty control sets equal energetic costs
+slack,baseline N slack,0,run_corrected.py,Offsets0.005 through0.030 are separate diagnostics
+slack,common stochastic draw,"Uniform[-.025,.025],40 generations",Run::events,1000-year central regimes;20/100-generation duration diagnostics
+slack,H instantaneous mapping,s_H=.05+.95*s_N,source row/trajectory writer,Central zero baseline; no empirical calibration
+network,grid/contact/decay,224x224 cells;50km;35km,Land::offsets,Distance-weighted contacts and explicit camp locations
+support,entry thresholds,40000/120000/250000 reachable-carrier units,struct P,Fishing/projectile/storage are assigned synthetic capabilities
+replacement,maintenance thresholds,40000/100000/200000,struct P,Explicit masters/apprentices and training pipeline remains
+buffering,conditional switching,enabled except no-switch ablation,Pop::cap,Only existing capability coverage diversifies accessible channels
+stochastic,seed rule,8800007+7919*rep,main,"Land+11, environment+1, both arm RNGs+2"
+scope,evidence status,separate synthetic implementation,current rerun,Repaired graph bookkeeping; no historical threshold estimation

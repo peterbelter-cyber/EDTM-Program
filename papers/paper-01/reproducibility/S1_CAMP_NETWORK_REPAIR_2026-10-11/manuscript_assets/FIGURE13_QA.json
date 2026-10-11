@@ -1,0 +1,24 @@
+{
+  "pass": true,
+  "pdf_pages": 1,
+  "pdf_text_stage_label_check": true,
+  "source_summary_path": "analysis/STOCHASTIC_ZERO_MEAN_TRAJECTORY_SUMMARY.csv",
+  "independent_summary_agreement": {
+    "H_mean": true,
+    "H_q10": true,
+    "H_q90": true,
+    "N_mean": true,
+    "N_q10": true,
+    "N_q90": true
+  },
+  "maximum_serialization_differences": {
+    "H_mean": 3.333698259666562e-07,
+    "H_q10": 7.275957614183426e-12,
+    "H_q90": 5.820766091346741e-11,
+    "N_mean": 3.333843778818846e-08,
+    "N_q10": 3.637978807091713e-12,
+    "N_q90": 5.4569682106375694e-12
+  },
+  "pdf_sha256": "aa6327f8406c813fbfe4ed20e37beee076c06a1df4fda99bcf77608d1bca2ca1",
+  "png_sha256": "fa1707bb6c15ad30d540aff6bdfe415d7b0a53f4bada9c0aa01b6a6081b055bc"
+}

@@ -1,0 +1,57 @@
+check,passed,detail
+STATIC_ZERO replicate IDs,True,100 rows; expected 100; IDs 0..99
+STATIC_ZERO finite numeric output,True,All numeric fields checked
+STATIC_ZERO stage nesting,True,Positive retained coverage requires prior invention and support
+STOCH_1000 replicate IDs,True,150 rows; expected 150; IDs 0..149
+STOCH_1000 finite numeric output,True,All numeric fields checked
+STOCH_1000 stage nesting,True,Positive retained coverage requires prior invention and support
+STOCH_NOSW replicate IDs,True,100 rows; expected 100; IDs 0..99
+STOCH_NOSW finite numeric output,True,All numeric fields checked
+STOCH_NOSW stage nesting,True,Positive retained coverage requires prior invention and support
+STOCH_500 replicate IDs,True,40 rows; expected 40; IDs 0..39
+STOCH_500 finite numeric output,True,All numeric fields checked
+STOCH_500 stage nesting,True,Positive retained coverage requires prior invention and support
+STOCH_2500 replicate IDs,True,40 rows; expected 40; IDs 0..39
+STOCH_2500 finite numeric output,True,All numeric fields checked
+STOCH_2500 stage nesting,True,Positive retained coverage requires prior invention and support
+STOCH_NORESOURCE replicate IDs,True,60 rows; expected 60; IDs 0..59
+STOCH_NORESOURCE finite numeric output,True,All numeric fields checked
+STOCH_NORESOURCE stage nesting,True,Positive retained coverage requires prior invention and support
+STOCH_NODISCONT replicate IDs,True,60 rows; expected 60; IDs 0..59
+STOCH_NODISCONT finite numeric output,True,All numeric fields checked
+STOCH_NODISCONT stage nesting,True,Positive retained coverage requires prior invention and support
+STOCH_NOP replicate IDs,True,20 rows; expected 20; IDs 0..19
+STOCH_NOP finite numeric output,True,All numeric fields checked
+STOCH_NOP stage nesting,True,Positive retained coverage requires prior invention and support
+STOCH_DT10 replicate IDs,True,30 rows; expected 30; IDs 0..29
+STOCH_DT10 finite numeric output,True,All numeric fields checked
+STOCH_DT10 stage nesting,True,Positive retained coverage requires prior invention and support
+STOCH_DT4 replicate IDs,True,20 rows; expected 20; IDs 0..19
+STOCH_DT4 finite numeric output,True,All numeric fields checked
+STOCH_DT4 stage nesting,True,Positive retained coverage requires prior invention and support
+OFF005 replicate IDs,True,30 rows; expected 30; IDs 0..29
+OFF005 finite numeric output,True,All numeric fields checked
+OFF005 stage nesting,True,Positive retained coverage requires prior invention and support
+OFF010 replicate IDs,True,30 rows; expected 30; IDs 0..29
+OFF010 finite numeric output,True,All numeric fields checked
+OFF010 stage nesting,True,Positive retained coverage requires prior invention and support
+OFF015 replicate IDs,True,30 rows; expected 30; IDs 0..29
+OFF015 finite numeric output,True,All numeric fields checked
+OFF015 stage nesting,True,Positive retained coverage requires prior invention and support
+OFF020 replicate IDs,True,30 rows; expected 30; IDs 0..29
+OFF020 finite numeric output,True,All numeric fields checked
+OFF020 stage nesting,True,Positive retained coverage requires prior invention and support
+OFF025 replicate IDs,True,20 rows; expected 20; IDs 0..19
+OFF025 finite numeric output,True,All numeric fields checked
+OFF025 stage nesting,True,Positive retained coverage requires prior invention and support
+OFF030 replicate IDs,True,20 rows; expected 20; IDs 0..19
+OFF030 finite numeric output,True,All numeric fields checked
+OFF030 stage nesting,True,Positive retained coverage requires prior invention and support
+static trajectory endpoint-summary agreement,True,All numeric fields for first20 endpoints; only scenario label differs
+static printed trajectory endpoint precision,True,max relative discrepancy=4.7350363e-06;6-significant-digit source output
+stochastic trajectory endpoint-summary agreement,True,All numeric fields for first30 endpoints; only scenario label differs
+stochastic printed trajectory endpoint precision,True,max relative discrepancy=4.0446659e-06;6-significant-digit source output
+Corrected deterministic replay,True,ID 888; SHA256 33597248491b1105c81412d28b52fdea4181141277495c3d27add8daa6e718d9 / 33597248491b1105c81412d28b52fdea4181141277495c3d27add8daa6e718d9
+No-penalty paired symmetry,True,All23 matched H_/N_ fields across20 pairs
+Graph invariants and tested-source identity,True,Independent verification receipt; current hashes match tested sources
+Corrected smoke is central replicate 0,True,Exact values; ignore single-row dtype inference

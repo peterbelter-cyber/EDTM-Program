@@ -1,0 +1,9 @@
+PASS two_camp_remove_reoccupy
+PASS occupied_add_and_empty_remove
+PASS corners_edges_diagonals
+PASS remove_adjacent_cluster
+PASS single_cell_and_low_census
+PASS randomized_17
+PASS randomized_8719
+PASS randomized_20261011
+SUMMARY cases=8 failures=0 checks=4127877 mutations=17403 max_near_error=4.4408920985006262e-15 max_degree_error=1.0516032489249483e-12

@@ -1,0 +1,71 @@
+--- PAPER1_V2_91_REVISED.tex
++++ PAPER1_V2_91_S1_CORRECTED.tex
+@@ -1,4 +1,4 @@
+-% Manuscript version: v2.91 -- reviewer revision
++% Manuscript version: v2.91 -- S1 camp-network repair, 2026-10-11
+ \documentclass[11pt]{article}
+ \usepackage[margin=1in]{geometry}
+ \usepackage[utf8]{inputenc}
+@@ -54,7 +54,7 @@
+ \hypersetup{
+   pdftitle={Energetic-Demographic Thresholds for Collective Intelligence: Cumulative Culture, Durable Specialization, and a Neanderthal Application},
+   pdfauthor={Peter Belter},
+-  pdfsubject={Energetic-Demographic Thresholds for Collective Intelligence; manuscript v2.91},
++  pdfsubject={Energetic-Demographic Thresholds for Collective Intelligence; manuscript v2.91; S1 camp-network repair, 2026-10-11},
+   pdfkeywords={collective intelligence, cumulative culture, energetic-demographic thresholds, effective cultural population size, division of labor, Neanderthals, durable specialization}
+ }
+ \pdftrailerid{A66C82F536FD406BA59B1ABBBF720066}
+@@ -2301,12 +2301,12 @@
+ \midrule
+ First crossing of the fishing support threshold & 145/150 (96.7\%) & 0/150 (0\%) \\
+ First fishing invention & 78/150 (52.0\%) & 0/150 (0\%) \\
+-Positive fishing operational coverage at the endpoint & 67/150 (44.7\%) & 0/150 (0\%) \\
++Positive fishing operational coverage at the endpoint & 68/150 (45.3\%) & 0/150 (0\%) \\
+ \midrule
+ Endpoint population & H-like & N-like \\
+ \midrule
+-Mean & 143,002 & 10,663 \\
+-Median & 71,041 & 10,632 \\
++Mean & 144,549 & 10,663 \\
++Median & 71,612 & 10,632 \\
+ \bottomrule
+ \end{tabular}
+ \end{table}
+@@ -2317,7 +2317,7 @@
+ \centering
+ \caption{Camp-scale model under a shared mean-zero ecological-support perturbation: stage rates for 150 paired histories. Panel B shows the first 30 paired histories from the same 150-pair ensemble.}
+ \label{fig:camp-scale}
+-\includegraphics[width=0.88\linewidth]{fig5_camp_scale_v2_11_flat.png}
++\includegraphics[width=0.88\linewidth]{FIGURE_13_S1_CORRECTED_2026-10-11.pdf}
+ \begin{chartgloss}
+ \chartglosslabel{} Panel A reports support crossing, first resource-opening
+ invention, and endpoint retention. Panel B reports lineage-specific ensemble
+@@ -2327,12 +2327,13 @@
+ \end{chartgloss}
+ \end{figure}
+ 
+-The exact S1 package, including source, raw and derived results, trajectories,
+-replay checks, and hashes, is archived at DOI
+-\href{https://doi.org/10.5281/zenodo.21940952}{10.5281/zenodo.21940952}. Within its \path{camp_scale_zero_mean_slack}
+-component, \path{source/zero_mean_slack_integrated_model.cpp} specifies the
+-remaining stochastic processes and \path{analysis/build_analysis.py} defines
+-the reported outcomes.
++The published S1 record is archived at DOI
++\href{https://doi.org/10.5281/zenodo.21940952}{10.5281/zenodo.21940952}.
++The implementation and results reported here are provided in the accompanying
++S1 camp-network supplement, including source, raw and derived results,
++trajectories, replay checks, and hashes. In that supplement,
++\path{source/zero_mean_slack_integrated_model.cpp} specifies the remaining
++stochastic processes and \path{analysis/build_analysis.py} defines the reported outcomes.
+ 
+ \subsection{B.5. Implementation limits}
+ 
+@@ -2502,7 +2503,7 @@
+ 
+ 
+ \section*{Data and code availability}
+-The central simulation and deposited diagnostics are available in EDTM v1.5 (Belter 2026d). The hospital analysis, Genomes-to-Camps supplement, and separate simulation archive S1 have their own cited records (Belter 2026a--c). The reproducibility supplement contains the 600-pair treatment controls and common-search-capacity sweep, the G01-by-energetic-burden diagnostic, the 49-cell burden--support grid, and all 27 climate-driver scenarios, including both reference windows, the earlier 300,000--0-year analyses, permutation controls, and matched-window BIOME4 comparisons. It is supplied as an unpublished v1.5.1 deposit candidate; the version-specific published citation remains v1.5. Appendix~B.2 maps the records and states the grid's output and replay limits.
++The central simulation and deposited diagnostics are available in EDTM v1.5 (Belter 2026d). The hospital analysis, Genomes-to-Camps supplement, and separate simulation archive S1 have their own cited records (Belter 2026a--c). The accompanying S1 camp-network supplement supplies the implementation and results reported in Appendix~B.4. The reproducibility supplement contains the 600-pair treatment controls and common-search-capacity sweep, the G01-by-energetic-burden diagnostic, the 49-cell burden--support grid, and all 27 climate-driver scenarios, including both reference windows, the earlier 300,000--0-year analyses, permutation controls, and matched-window BIOME4 comparisons. It is supplied as an unpublished v1.5.1 deposit candidate; the version-specific published citation remains v1.5. Appendix~B.2 maps the records and states the grid's output and replay limits.
+ 
+ \section*{Declaration of competing interest}
+ The author declares no known competing financial interests or personal relationships that could have appeared to influence the work reported in this paper.

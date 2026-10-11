@@ -1,0 +1,37 @@
+{
+  "analysis": "complete",
+  "validation_passed": true,
+  "central_before": {
+    "pairs": 150,
+    "H_support": 145,
+    "H_invention": 78,
+    "H_retention": 67,
+    "H_mean": 143002.13111831664,
+    "H_median": 71041.16394635,
+    "H_below_start": 0,
+    "N_support": 0,
+    "N_invention": 0,
+    "N_retention": 0,
+    "N_mean": 10663.0838789718,
+    "N_median": 10632.40297575,
+    "N_below_start": 150,
+    "geometric_ratio": 9.671328687926515
+  },
+  "central_after": {
+    "pairs": 150,
+    "H_support": 145,
+    "H_invention": 78,
+    "H_retention": 68,
+    "H_mean": 144549.32596534467,
+    "H_median": 71611.5532673,
+    "H_below_start": 0,
+    "N_support": 0,
+    "N_invention": 0,
+    "N_retention": 0,
+    "N_mean": 10663.0838789718,
+    "N_median": 10632.40297575,
+    "N_below_start": 150,
+    "geometric_ratio": 9.761536748127805
+  },
+  "representative_rep": 17
+}

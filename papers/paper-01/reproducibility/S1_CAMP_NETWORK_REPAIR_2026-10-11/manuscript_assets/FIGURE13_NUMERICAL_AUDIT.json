@@ -1,0 +1,238 @@
+{
+  "source": "Corrected executed S1 records; no simulator run by figure builder",
+  "stage_denominator": 150,
+  "stage_counts": {
+    "H": [
+      145,
+      78,
+      68
+    ],
+    "N": [
+      0,
+      0,
+      0
+    ]
+  },
+  "stage_percentages": {
+    "H": [
+      96.66666666666667,
+      52.0,
+      45.33333333333333
+    ],
+    "N": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "trajectory_replicates": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "trajectory_time_points": 601,
+  "trajectory_statistic": "Arithmetic mean; linear 10th/90th population percentiles",
+  "trajectory_serialization": "Input trajectory populations have six significant figures",
+  "trajectory_endpoint_matches_raw_within_serialization_precision": true,
+  "endpoint_population_full_150": {
+    "H": {
+      "mean": 144549.32596534467,
+      "median": 71611.5532673
+    },
+    "N": {
+      "mean": 10663.0838789718,
+      "median": 10632.40297575
+    }
+  },
+  "endpoint_population_first_30": {
+    "H": 141839.20666666664,
+    "N": 10840.158666666666
+  },
+  "N_below_initial_count": 150,
+  "headline": "Camp-scale mean-zero-slack model: no N-like history crosses support;\nall end below start",
+  "inputs": [
+    {
+      "path": "raw/STOCH_1000.csv",
+      "sha256": "516d7dff9beaaa5fd0000ed119576876fc4cf516fbff08cbeea22e55d6f685a7"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_0.csv",
+      "sha256": "7193f4e85031142d26a86ac945a45ab8538d9519ecf54e3f388b6b7b5a033170"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_1.csv",
+      "sha256": "165f9e239a040f719f108293d46181978eaae053741f571eb869a88fd3460a59"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_2.csv",
+      "sha256": "23d9161a7741f80a3982a9cc8e77b29aab82633307887ae511edd99268ade8fd"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_3.csv",
+      "sha256": "5d596c4a5c588bffc9e67462784a0ec2a5af1a982b26c7cabea06fc2151d8580"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_4.csv",
+      "sha256": "33f72bb6b92713c9f481c0daaa74504c32d6a4e99c44bad46f627601010e6be4"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_5.csv",
+      "sha256": "1caba439c6d753361807b5480e6d99e868c05da83cb354575cbb108c4b016107"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_6.csv",
+      "sha256": "8105fcdbf6deaacff2abf39415392b541a483ba9d79e85c71e940c17e64ad504"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_7.csv",
+      "sha256": "de1396b403569a5617276ae35e79b48886319bcac40e861233cafc82c17ebfd7"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_8.csv",
+      "sha256": "9e86190be4bb8ef13c7a885b6591714163edd31026c5c021c465b539c0a6d0d6"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_9.csv",
+      "sha256": "754bd4b8b7856749f111ba4357f9eddac203fb9c7eee4f56fe1aea345b4b3669"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_10.csv",
+      "sha256": "7466cb0a5da633a3d274910a971fdb412225f78b265b915008663615727c2fed"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_11.csv",
+      "sha256": "36d599bd8eaa042c6727fa86cfd526058f79b75ec87d92d0ebeff7f85421daf0"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_12.csv",
+      "sha256": "b530a9d6d0bc4f5cb19b55f7d1ee3f638021226234f341d3a177d40135d6e4e2"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_13.csv",
+      "sha256": "e9f9d78e7a29cbcf175871d2c6674917dfcea713bcfed05540d93714defe2c20"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_14.csv",
+      "sha256": "48997f6b7324efd88da22a9d5266cf847d51b6db7baec239555b2ce188e84a75"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_15.csv",
+      "sha256": "6954ec0e51263e95c3fd6350cf372d7862c8b72d4c0fd16120609302ca190b0b"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_16.csv",
+      "sha256": "f75c34a937aacfb7a8f61c9ec26313f77cc48802540e44056cc6dd27f1cfd86a"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_17.csv",
+      "sha256": "54b7490b90f0bb3d7b1edec37710006219b5838ee98565e5e7d2936e1cf34761"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_18.csv",
+      "sha256": "14292cfdf47242c75f980abbfa315e0a46748a3ddcc0efac37374f8398872e7a"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_19.csv",
+      "sha256": "2ad935241368a9f2d76b9b84faa39099c79047a45d4153c01f7bf87c762e7776"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_20.csv",
+      "sha256": "077e632166aa9ab906b5960dff9eaf8200def8a077c783a30d645cbfbc990a87"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_21.csv",
+      "sha256": "a9eb2610f91dc59452aa7f16403522c66effc2fff2b9dc3176a2f1872dc5b78b"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_22.csv",
+      "sha256": "93cc39ee8b5c2ba29390150dc61f25d37c6e8351b2ee763dc640a8ec2c60613c"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_23.csv",
+      "sha256": "2c03502b94861058afe114670bb67e3a6e84c8cfb26d6430d4213a16486dc99b"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_24.csv",
+      "sha256": "25b13ee6df65007c827a4137f2e7070be2095c0df718bf818481457a8bcee63c"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_25.csv",
+      "sha256": "1527114397b97e08f291da48fae9abb1449e5eba145c022482855cfe3773fee6"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_26.csv",
+      "sha256": "35d6cb3a94084a683839186145658a49ae4cf1d0c512e7b4fb992a8f332717fa"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_27.csv",
+      "sha256": "1ce358ec008f0fccedca151e5b4c92a3b6fb0f002683c776db5d7f076dc5cdc1"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_28.csv",
+      "sha256": "2702eaae0abf0d750e894682a5a236d5d7c4737ff29fe5a261880eb0a317e759"
+    },
+    {
+      "path": "analysis/trajectory_stochastic_29.csv",
+      "sha256": "c486bbf2d4beac2af37c8bd3cd4f54f90fbafe1041f9bf0ce2947b56e443bd54"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "FIGURE13_TRAJECTORY_SUMMARY.csv",
+      "sha256": "49086d04b367117c1a4ee68ddf75e785e918bb5903448da62233cb17f6cafe43"
+    },
+    {
+      "path": "FIGURE_13_S1_CORRECTED_2026-10-11.pdf",
+      "sha256": "aa6327f8406c813fbfe4ed20e37beee076c06a1df4fda99bcf77608d1bca2ca1"
+    },
+    {
+      "path": "FIGURE_13_S1_CORRECTED_2026-10-11.png",
+      "sha256": "fa1707bb6c15ad30d540aff6bdfe415d7b0a53f4bada9c0aa01b6a6081b055bc"
+    },
+    {
+      "path": "FIGURE_13_S1_CORRECTED_2026-10-11_greyscale.png",
+      "sha256": "3d6bcca1789123b200edb77d46ddbfaa5036884373c603aa3b38983092cf0dea"
+    },
+    {
+      "path": "FIGURE_13_S1_CORRECTED_2026-10-11_reading_size.png",
+      "sha256": "1473e8cfdefd35dd61403b8f9550fc345d0cc882ed08efc71ff341a306c5b0af"
+    },
+    {
+      "path": "FIGURE_13_S1_CORRECTED_2026-10-11_reading_size_greyscale.png",
+      "sha256": "42c3d8daa9dce454ad809668d2c820f74c5874e0824e7c945a0c5f44f3257005"
+    }
+  ],
+  "builder_sha256": "2e5448fdc57e6d619cdc0b1112d4c348041b5a459ad2c4aa0d24d45bc6c62a52",
+  "dimensions_inches": [
+    6.37,
+    4.05
+  ],
+  "png_dpi": 300
+}

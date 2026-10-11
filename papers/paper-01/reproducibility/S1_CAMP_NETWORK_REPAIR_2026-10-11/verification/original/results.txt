@@ -1,0 +1,9 @@
+FAIL two_camp_remove_reoccupy: remove A; B remains: near[0]: actual=0 expected=1.0822722613488371
+FAIL occupied_add_and_empty_remove: remove boundary camp: near[5]: actual=0 expected=0.92834703694863074
+FAIL corners_edges_diagonals: boundary clear 0: near[0]: actual=0 expected=3.0928915596463051
+FAIL remove_adjacent_cluster: cluster removal 8: near[8]: actual=0 expected=8.0424771931898711
+PASS single_cell_and_low_census
+FAIL randomized_17: random remove 19: near[19]: actual=0 expected=0.92834703694863074
+FAIL randomized_8719: random remove 41: near[28]: actual=0 expected=2.0106192982974678
+FAIL randomized_20261011: random remove 35: near[32]: actual=0 expected=2.0106192982974678
+SUMMARY cases=8 failures=7 checks=32307 mutations=565 max_near_error=8.0424771931898711 max_degree_error=4.2632564145606011e-14

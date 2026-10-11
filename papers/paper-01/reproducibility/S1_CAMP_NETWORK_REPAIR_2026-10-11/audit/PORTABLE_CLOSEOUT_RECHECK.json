@@ -1,0 +1,544 @@
+{
+  "verdict": "PASS",
+  "source_checks": [
+    {
+      "source": "zero_mean_slack_integrated_model.cpp",
+      "sha256": "2a86c528afae51d6befc975257e249d9efba39d8dbffe4936dcc835483492b55",
+      "sole_semantic_change_confirmed": true,
+      "matches_graph_test_and_final_compile": true
+    },
+    {
+      "source": "zero_mean_slack_integrated_model_dt10.cpp",
+      "sha256": "266d70c5dce30409864ca7c395713cd507b1da89a7edf1e22b456fc9f45bbaae",
+      "sole_semantic_change_confirmed": true,
+      "matches_graph_test_and_final_compile": true
+    },
+    {
+      "source": "zero_mean_slack_integrated_model_dt4.cpp",
+      "sha256": "3024786aaece669a92d6ff9e59b05521c28fef483338d8d1251eaaeca945d54b",
+      "sole_semantic_change_confirmed": true,
+      "matches_graph_test_and_final_compile": true
+    }
+  ],
+  "manifest_checks": {
+    "final_endpoint_files": 22,
+    "endpoint_files_identical_to_first_run": 22,
+    "complete_trajectories": 50,
+    "trajectory_rows_each": 601,
+    "executions_per_runner_invocation": 834,
+    "repeated_runner_invocation_adds_no_independent_scientific_replicates": true,
+    "manifest_sha256": "c2d905f6fe0ab65c3f51804de187f7602a70de1c3d1a784987cfcee3fb0ecc0b",
+    "atomic_export_recheck_sha256": "75b3e965e4bf761e1b22b8abc678917fbe53f707b55ba9e724c3be8705158425"
+  },
+  "scientific_scenarios": [
+    {
+      "scenario": "STATIC_ZERO",
+      "pairs": 100,
+      "before": {
+        "H_support": 93,
+        "H_invention": 50,
+        "H_retention": 44,
+        "H_mean": 136493.456487311,
+        "H_median": 61721.34382365,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10584.4907993697,
+        "N_median": 10562.380737250001,
+        "geometric_ratio": 8.974977114507446
+      },
+      "after": {
+        "H_support": 93,
+        "H_invention": 51,
+        "H_retention": 43,
+        "H_mean": 135475.111558979,
+        "H_median": 60582.928233,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10584.4907993697,
+        "N_median": 10562.380737250001,
+        "geometric_ratio": 8.89227319111016
+      }
+    },
+    {
+      "scenario": "STOCH_1000",
+      "pairs": 150,
+      "before": {
+        "H_support": 145,
+        "H_invention": 78,
+        "H_retention": 67,
+        "H_mean": 143002.13111831667,
+        "H_median": 71041.16394635,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10663.0838789718,
+        "N_median": 10632.40297575,
+        "geometric_ratio": 9.671328687928602
+      },
+      "after": {
+        "H_support": 145,
+        "H_invention": 78,
+        "H_retention": 68,
+        "H_mean": 144549.32596534467,
+        "H_median": 71611.5532673,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10663.0838789718,
+        "N_median": 10632.40297575,
+        "geometric_ratio": 9.761536748130101
+      }
+    },
+    {
+      "scenario": "STOCH_NOSW",
+      "pairs": 100,
+      "before": {
+        "H_support": 97,
+        "H_invention": 52,
+        "H_retention": 48,
+        "H_mean": 139047.708929315,
+        "H_median": 70717.56090205,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10549.7222511047,
+        "N_median": 10486.73359155,
+        "geometric_ratio": 9.698370809079073
+      },
+      "after": {
+        "H_support": 97,
+        "H_invention": 52,
+        "H_retention": 47,
+        "H_mean": 141105.803743587,
+        "H_median": 69845.6757146,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10549.7222511047,
+        "N_median": 10486.73359155,
+        "geometric_ratio": 9.753236460042375
+      }
+    },
+    {
+      "scenario": "STOCH_500",
+      "pairs": 40,
+      "before": {
+        "H_support": 38,
+        "H_invention": 18,
+        "H_retention": 15,
+        "H_mean": 114796.14694541,
+        "H_median": 63833.899561800004,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10683.140955679999,
+        "N_median": 11075.5910249,
+        "geometric_ratio": 8.026051369411212
+      },
+      "after": {
+        "H_support": 38,
+        "H_invention": 18,
+        "H_retention": 15,
+        "H_mean": 115898.9717061375,
+        "H_median": 63833.90938645,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10683.140955679999,
+        "N_median": 11075.5910249,
+        "geometric_ratio": 8.05836324966367
+      }
+    },
+    {
+      "scenario": "STOCH_2500",
+      "pairs": 40,
+      "before": {
+        "H_support": 36,
+        "H_invention": 16,
+        "H_retention": 14,
+        "H_mean": 128493.54539293749,
+        "H_median": 58053.48046125,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10632.70957513525,
+        "N_median": 10887.80048385,
+        "geometric_ratio": 8.59499440296214
+      },
+      "after": {
+        "H_support": 36,
+        "H_invention": 16,
+        "H_retention": 15,
+        "H_mean": 129192.4123120825,
+        "H_median": 59071.2199142,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10632.70957513525,
+        "N_median": 10887.80048385,
+        "geometric_ratio": 8.619226148590235
+      }
+    },
+    {
+      "scenario": "STOCH_NORESOURCE",
+      "pairs": 60,
+      "before": {
+        "H_support": 57,
+        "H_invention": 31,
+        "H_retention": 20,
+        "H_mean": 56959.811775831666,
+        "H_median": 55846.08073875,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10538.4984930115,
+        "N_median": 10708.9336634,
+        "geometric_ratio": 5.385576590216807
+      },
+      "after": {
+        "H_support": 57,
+        "H_invention": 31,
+        "H_retention": 19,
+        "H_mean": 56959.792431463335,
+        "H_median": 55840.5645381,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10538.4984930115,
+        "N_median": 10708.9336634,
+        "geometric_ratio": 5.385558669355764
+      }
+    },
+    {
+      "scenario": "STOCH_NODISCONT",
+      "pairs": 60,
+      "before": {
+        "H_support": 60,
+        "H_invention": 54,
+        "H_retention": 52,
+        "H_mean": 401871.3671333467,
+        "H_median": 483032.931637,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 19652.009712613333,
+        "N_median": 19762.80628155,
+        "geometric_ratio": 17.67346532911789
+      },
+      "after": {
+        "H_support": 60,
+        "H_invention": 54,
+        "H_retention": 52,
+        "H_mean": 401871.3671333467,
+        "H_median": 483032.931637,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 19652.009712613333,
+        "N_median": 19762.80628155,
+        "geometric_ratio": 17.67346532911789
+      }
+    },
+    {
+      "scenario": "STOCH_NOP",
+      "pairs": 20,
+      "before": {
+        "H_support": 19,
+        "H_invention": 10,
+        "H_retention": 7,
+        "H_mean": 122151.968620885,
+        "H_median": 65706.3564856,
+        "N_support": 19,
+        "N_invention": 10,
+        "N_retention": 7,
+        "N_mean": 122151.968620885,
+        "N_median": 65706.3564856,
+        "geometric_ratio": 1.0
+      },
+      "after": {
+        "H_support": 19,
+        "H_invention": 10,
+        "H_retention": 8,
+        "H_mean": 122857.204539045,
+        "H_median": 65705.28095095,
+        "N_support": 19,
+        "N_invention": 10,
+        "N_retention": 8,
+        "N_mean": 122857.204539045,
+        "N_median": 65705.28095095,
+        "geometric_ratio": 1.0
+      }
+    },
+    {
+      "scenario": "STOCH_DT10",
+      "pairs": 30,
+      "before": {
+        "H_support": 30,
+        "H_invention": 10,
+        "H_retention": 9,
+        "H_mean": 105066.28994751,
+        "H_median": 57529.75935025,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 9989.919287889334,
+        "N_median": 10096.04291905,
+        "geometric_ratio": 7.8286596366097685
+      },
+      "after": {
+        "H_support": 30,
+        "H_invention": 10,
+        "H_retention": 9,
+        "H_mean": 104691.21234061666,
+        "H_median": 57529.346485400005,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 9989.919287889334,
+        "N_median": 10096.04291905,
+        "geometric_ratio": 7.827120279767205
+      }
+    },
+    {
+      "scenario": "STOCH_DT4",
+      "pairs": 20,
+      "before": {
+        "H_support": 19,
+        "H_invention": 7,
+        "H_retention": 5,
+        "H_mean": 128461.607439215,
+        "H_median": 55476.8794748,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10917.7744548505,
+        "N_median": 10777.7347677,
+        "geometric_ratio": 7.18599637788219
+      },
+      "after": {
+        "H_support": 19,
+        "H_invention": 7,
+        "H_retention": 5,
+        "H_mean": 109510.17653513,
+        "H_median": 56313.638360900004,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 10917.7744548505,
+        "N_median": 10777.7347677,
+        "geometric_ratio": 6.586208561528686
+      }
+    },
+    {
+      "scenario": "OFF005",
+      "pairs": 30,
+      "before": {
+        "H_support": 30,
+        "H_invention": 19,
+        "H_retention": 19,
+        "H_mean": 181509.70096883998,
+        "H_median": 134325.962152,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 11142.890676008334,
+        "N_median": 11072.5608434,
+        "geometric_ratio": 12.842715056174562
+      },
+      "after": {
+        "H_support": 30,
+        "H_invention": 19,
+        "H_retention": 19,
+        "H_mean": 183243.34630808668,
+        "H_median": 136179.5383025,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 11142.890676008334,
+        "N_median": 11072.5608434,
+        "geometric_ratio": 12.869136044716177
+      }
+    },
+    {
+      "scenario": "OFF010",
+      "pairs": 30,
+      "before": {
+        "H_support": 30,
+        "H_invention": 19,
+        "H_retention": 19,
+        "H_mean": 252724.42733624333,
+        "H_median": 264909.7668865,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 12206.180941342667,
+        "N_median": 12069.18344015,
+        "geometric_ratio": 16.392997702523065
+      },
+      "after": {
+        "H_support": 30,
+        "H_invention": 20,
+        "H_retention": 20,
+        "H_mean": 256327.31605648666,
+        "H_median": 263741.756886,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 12206.180941342667,
+        "N_median": 12069.18344015,
+        "geometric_ratio": 16.678187267610202
+      }
+    },
+    {
+      "scenario": "OFF015",
+      "pairs": 30,
+      "before": {
+        "H_support": 30,
+        "H_invention": 29,
+        "H_retention": 28,
+        "H_mean": 334248.9232928667,
+        "H_median": 366125.779366,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 14167.268113457,
+        "N_median": 14078.1830307,
+        "geometric_ratio": 22.187733271140633
+      },
+      "after": {
+        "H_support": 30,
+        "H_invention": 29,
+        "H_retention": 28,
+        "H_mean": 338757.56379133335,
+        "H_median": 385392.09068699996,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 14167.268113457,
+        "N_median": 14078.1830307,
+        "geometric_ratio": 22.443001490244733
+      }
+    },
+    {
+      "scenario": "OFF020",
+      "pairs": 30,
+      "before": {
+        "H_support": 30,
+        "H_invention": 29,
+        "H_retention": 28,
+        "H_mean": 374581.25787483336,
+        "H_median": 387557.02224049997,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 16982.71008211,
+        "N_median": 17146.77477515,
+        "geometric_ratio": 21.324831515676102
+      },
+      "after": {
+        "H_support": 30,
+        "H_invention": 29,
+        "H_retention": 28,
+        "H_mean": 382033.5009548,
+        "H_median": 396840.06631599995,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 16982.805477896665,
+        "N_median": 17146.77477515,
+        "geometric_ratio": 21.74799670054327
+      }
+    },
+    {
+      "scenario": "OFF025",
+      "pairs": 20,
+      "before": {
+        "H_support": 20,
+        "H_invention": 20,
+        "H_retention": 20,
+        "H_mean": 401528.75812555,
+        "H_median": 432417.8163615,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 20336.598140255,
+        "N_median": 20589.42319415,
+        "geometric_ratio": 19.398608394514056
+      },
+      "after": {
+        "H_support": 20,
+        "H_invention": 19,
+        "H_retention": 19,
+        "H_mean": 389299.087745,
+        "H_median": 407507.7606255,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 20336.598140255,
+        "N_median": 20589.42319415,
+        "geometric_ratio": 18.44720838887299
+      }
+    },
+    {
+      "scenario": "OFF030",
+      "pairs": 20,
+      "before": {
+        "H_support": 20,
+        "H_invention": 20,
+        "H_retention": 20,
+        "H_mean": 430192.15752575,
+        "H_median": 441021.0206685,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 24860.475599515,
+        "N_median": 25087.285525649997,
+        "geometric_ratio": 17.398492878691002
+      },
+      "after": {
+        "H_support": 20,
+        "H_invention": 20,
+        "H_retention": 20,
+        "H_mean": 426156.09162515,
+        "H_median": 436580.5251475,
+        "N_support": 0,
+        "N_invention": 0,
+        "N_retention": 0,
+        "N_mean": 24860.673918885,
+        "N_median": 25087.285525649997,
+        "geometric_ratio": 17.199430374197608
+      }
+    }
+  ],
+  "central_retention_switches": [
+    {
+      "rep": 0,
+      "before": false,
+      "after": true
+    },
+    {
+      "rep": 32,
+      "before": false,
+      "after": true
+    },
+    {
+      "rep": 114,
+      "before": true,
+      "after": false
+    }
+  ],
+  "all_central_higher_cost_arm_fields_unchanged": true,
+  "equal_cost_symmetry": {
+    "pairs": 20,
+    "matched_fields_per_pair": 23,
+    "all_equal": true,
+    "all_ratios_exactly_one": true
+  },
+  "trajectory_exports_are_overlapping_replicates": {
+    "static": 20,
+    "stochastic": 30,
+    "endpoint_numeric_parity": true
+  }
+}

@@ -1,6 +1,6 @@
 # EDTM Program
 
-EDTM is the umbrella research program. It holds every paper in the series
+EDTM (Energetic-Demographic Threshold Model) is the umbrella research program. It holds every paper in the series
 (Papers 1–7) and the shared material they depend on: notation, terminology,
 claim status, audits, and reproducibility packages.
 
@@ -32,7 +32,7 @@ tests/                 tests for the tooling
 
 | Paper | Folder | Status |
 | ----- | ------ | ------ |
-| 1 | [papers/paper-01](papers/paper-01) | Simulation reproducibility archive v1.4 (2026-08-18) |
+| 1 | [papers/paper-01](papers/paper-01) | Manuscript v2.91 under review; S1 camp-network repair closed 2026-10-11; central EDTM v1.5.3 |
 | 2 | [papers/paper-02](papers/paper-02) | Original SSRN submission |
 | 3 | [papers/paper-03](papers/paper-03) | — |
 | 4 | [papers/paper-04](papers/paper-04) | — |

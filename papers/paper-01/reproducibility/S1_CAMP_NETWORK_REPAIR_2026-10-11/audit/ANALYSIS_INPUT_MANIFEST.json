@@ -1,0 +1,296 @@
+{
+  "script_sha256": "1b135858a2f3e1913cc2db88167db47f7dc8a6540da966aa9d7279b01a363da9",
+  "inputs": [
+    {
+      "file": "analysis/trajectory_static_0.csv",
+      "sha256": "352a25c3c4a142d6d5d0fce2899401ca45f76eb6113d32a7d95c069714558c66"
+    },
+    {
+      "file": "analysis/trajectory_static_1.csv",
+      "sha256": "4c42a0752a0349a8f102a6b20e65e8860008a9c3daa947ca31174ac7fa70d5d8"
+    },
+    {
+      "file": "analysis/trajectory_static_10.csv",
+      "sha256": "0007ac3dea1e1dcca2773be5831ddbd972b5b4c4d3d5a9a3cfc2741a35d26e57"
+    },
+    {
+      "file": "analysis/trajectory_static_11.csv",
+      "sha256": "2cff47277c8646bdf33d7e6eb061000aaa1f6a6e379ba6211ff3b2801ce1ca9b"
+    },
+    {
+      "file": "analysis/trajectory_static_12.csv",
+      "sha256": "0209b0c4dd5dbe0dc71f6111d4a198adc6b07532219bd56f31c875ba8f7a9b7e"
+    },
+    {
+      "file": "analysis/trajectory_static_13.csv",
+      "sha256": "ccc8c344c42cc7fe622e514d2ecce55f9ee5721c858717c998486aa80c7654a4"
+    },
+    {
+      "file": "analysis/trajectory_static_14.csv",
+      "sha256": "002b4102e8769feb24fc90384d507322453c82842a45bfc928ff2f400b89f90b"
+    },
+    {
+      "file": "analysis/trajectory_static_15.csv",
+      "sha256": "2eae8dae80cdb7666541dfc03e39abc31687df4d32dd65f4fcd2060683b06cb3"
+    },
+    {
+      "file": "analysis/trajectory_static_16.csv",
+      "sha256": "c73d7638c0e47ea346a44b2b73b81359a478284d8c1df61d248c966a64d37c7a"
+    },
+    {
+      "file": "analysis/trajectory_static_17.csv",
+      "sha256": "f6d923fb4ff6ed8ce740eda575c0cd67cbaa56f0151645a029dbad1998706b28"
+    },
+    {
+      "file": "analysis/trajectory_static_18.csv",
+      "sha256": "08be7644b4309f77045e9b0d073062a4919a13aa141182e7d44c69ec43e9ee45"
+    },
+    {
+      "file": "analysis/trajectory_static_19.csv",
+      "sha256": "77cc8b733600c47032aaa1f52c071911367f0a1f584c7b66a42c66a123574b07"
+    },
+    {
+      "file": "analysis/trajectory_static_2.csv",
+      "sha256": "34db29fd285342c9604bdb8bc06be10bea69d38c1b21aee38305beaa787ce659"
+    },
+    {
+      "file": "analysis/trajectory_static_3.csv",
+      "sha256": "e083b1ce693653f72a84753028b46c8369ed3d74ed35a9c94b28e70698601054"
+    },
+    {
+      "file": "analysis/trajectory_static_4.csv",
+      "sha256": "6759db4caee30787eeffbaaaf45713283b19007e53f83e9b2e506da3ccccf9d5"
+    },
+    {
+      "file": "analysis/trajectory_static_5.csv",
+      "sha256": "3fb074a7817a36e7c45acc165d974340c09b7a51a6a3a578f950fd6fa82936d4"
+    },
+    {
+      "file": "analysis/trajectory_static_6.csv",
+      "sha256": "626a6cec25f98d7146b7b4b1f9a3240c3d89f1f6d7426689dae4358ae1f6ca37"
+    },
+    {
+      "file": "analysis/trajectory_static_7.csv",
+      "sha256": "54704b02bcc68c7ff2e7af50e28ca5348de1b3dd5bcfecebee3f57cdb88ed7bb"
+    },
+    {
+      "file": "analysis/trajectory_static_8.csv",
+      "sha256": "56a3177cc662f00e674059810d53b2b23a73ccc5d17d7fef6824f9346b9324f8"
+    },
+    {
+      "file": "analysis/trajectory_static_9.csv",
+      "sha256": "2dfa1da0bb135fc3e6efae112706b06309e756d00f84e5585e22bc13ff3299d6"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_0.csv",
+      "sha256": "7193f4e85031142d26a86ac945a45ab8538d9519ecf54e3f388b6b7b5a033170"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_1.csv",
+      "sha256": "165f9e239a040f719f108293d46181978eaae053741f571eb869a88fd3460a59"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_10.csv",
+      "sha256": "7466cb0a5da633a3d274910a971fdb412225f78b265b915008663615727c2fed"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_11.csv",
+      "sha256": "36d599bd8eaa042c6727fa86cfd526058f79b75ec87d92d0ebeff7f85421daf0"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_12.csv",
+      "sha256": "b530a9d6d0bc4f5cb19b55f7d1ee3f638021226234f341d3a177d40135d6e4e2"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_13.csv",
+      "sha256": "e9f9d78e7a29cbcf175871d2c6674917dfcea713bcfed05540d93714defe2c20"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_14.csv",
+      "sha256": "48997f6b7324efd88da22a9d5266cf847d51b6db7baec239555b2ce188e84a75"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_15.csv",
+      "sha256": "6954ec0e51263e95c3fd6350cf372d7862c8b72d4c0fd16120609302ca190b0b"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_16.csv",
+      "sha256": "f75c34a937aacfb7a8f61c9ec26313f77cc48802540e44056cc6dd27f1cfd86a"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_17.csv",
+      "sha256": "54b7490b90f0bb3d7b1edec37710006219b5838ee98565e5e7d2936e1cf34761"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_18.csv",
+      "sha256": "14292cfdf47242c75f980abbfa315e0a46748a3ddcc0efac37374f8398872e7a"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_19.csv",
+      "sha256": "2ad935241368a9f2d76b9b84faa39099c79047a45d4153c01f7bf87c762e7776"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_2.csv",
+      "sha256": "23d9161a7741f80a3982a9cc8e77b29aab82633307887ae511edd99268ade8fd"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_20.csv",
+      "sha256": "077e632166aa9ab906b5960dff9eaf8200def8a077c783a30d645cbfbc990a87"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_21.csv",
+      "sha256": "a9eb2610f91dc59452aa7f16403522c66effc2fff2b9dc3176a2f1872dc5b78b"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_22.csv",
+      "sha256": "93cc39ee8b5c2ba29390150dc61f25d37c6e8351b2ee763dc640a8ec2c60613c"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_23.csv",
+      "sha256": "2c03502b94861058afe114670bb67e3a6e84c8cfb26d6430d4213a16486dc99b"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_24.csv",
+      "sha256": "25b13ee6df65007c827a4137f2e7070be2095c0df718bf818481457a8bcee63c"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_25.csv",
+      "sha256": "1527114397b97e08f291da48fae9abb1449e5eba145c022482855cfe3773fee6"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_26.csv",
+      "sha256": "35d6cb3a94084a683839186145658a49ae4cf1d0c512e7b4fb992a8f332717fa"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_27.csv",
+      "sha256": "1ce358ec008f0fccedca151e5b4c92a3b6fb0f002683c776db5d7f076dc5cdc1"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_28.csv",
+      "sha256": "2702eaae0abf0d750e894682a5a236d5d7c4737ff29fe5a261880eb0a317e759"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_29.csv",
+      "sha256": "c486bbf2d4beac2af37c8bd3cd4f54f90fbafe1041f9bf0ce2947b56e443bd54"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_3.csv",
+      "sha256": "5d596c4a5c588bffc9e67462784a0ec2a5af1a982b26c7cabea06fc2151d8580"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_4.csv",
+      "sha256": "33f72bb6b92713c9f481c0daaa74504c32d6a4e99c44bad46f627601010e6be4"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_5.csv",
+      "sha256": "1caba439c6d753361807b5480e6d99e868c05da83cb354575cbb108c4b016107"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_6.csv",
+      "sha256": "8105fcdbf6deaacff2abf39415392b541a483ba9d79e85c71e940c17e64ad504"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_7.csv",
+      "sha256": "de1396b403569a5617276ae35e79b48886319bcac40e861233cafc82c17ebfd7"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_8.csv",
+      "sha256": "9e86190be4bb8ef13c7a885b6591714163edd31026c5c021c465b539c0a6d0d6"
+    },
+    {
+      "file": "analysis/trajectory_stochastic_9.csv",
+      "sha256": "754bd4b8b7856749f111ba4357f9eddac203fb9c7eee4f56fe1aea345b4b3669"
+    },
+    {
+      "file": "raw/NEW_STATIC_AUDIT.csv",
+      "sha256": "a49761c3bb7f94d21150bd94fe371956cdb6be3f1e8cb6bb560638333ffb8410"
+    },
+    {
+      "file": "raw/OFF005.csv",
+      "sha256": "5398a3305295e7cbd6abab660440f72c21bbf0644e7c811900d0ef5b5bb70e98"
+    },
+    {
+      "file": "raw/OFF010.csv",
+      "sha256": "75a82c157bb7d55ebe96d8f7576dd0423a1e2c11ffb2c450c5df958c221d59be"
+    },
+    {
+      "file": "raw/OFF015.csv",
+      "sha256": "caa2026294dfa175c5b1a290d4aa743a8a02f6fc39b5cd6fe41970090c476c50"
+    },
+    {
+      "file": "raw/OFF020.csv",
+      "sha256": "9e4ac9c69ab58a25584c9cd0ab756ea2504bd4963864ef52be8fe434dce58dcb"
+    },
+    {
+      "file": "raw/OFF025.csv",
+      "sha256": "e0798381f2b88e33e6eb6b8c94443a884f1dbe003173070cf3e59af93aed3467"
+    },
+    {
+      "file": "raw/OFF030.csv",
+      "sha256": "b8b116cd986019c6e026ac5404939c542321a76b36db8cd90f48c61d26eaeb89"
+    },
+    {
+      "file": "raw/REPLAY_A.csv",
+      "sha256": "33597248491b1105c81412d28b52fdea4181141277495c3d27add8daa6e718d9"
+    },
+    {
+      "file": "raw/REPLAY_B.csv",
+      "sha256": "33597248491b1105c81412d28b52fdea4181141277495c3d27add8daa6e718d9"
+    },
+    {
+      "file": "raw/STATIC_ZERO.csv",
+      "sha256": "029fc41a0bb51c5ce148a768705c740a4da421b552527c3d748361b15b96e07d"
+    },
+    {
+      "file": "raw/STOCH_1000.csv",
+      "sha256": "516d7dff9beaaa5fd0000ed119576876fc4cf516fbff08cbeea22e55d6f685a7"
+    },
+    {
+      "file": "raw/STOCH_2500.csv",
+      "sha256": "42612ea880a45976bf9555ccc9669d1cb0d672507f6555bf44bc615141aa9194"
+    },
+    {
+      "file": "raw/STOCH_500.csv",
+      "sha256": "9530b4d7b3fa97e370024da98bd315a9295f4b8e953b1900d25f2dfd0f769b69"
+    },
+    {
+      "file": "raw/STOCH_DT10.csv",
+      "sha256": "5ebfd353beea6464daca3861727a20fe816c52d23a75a05724dc9e604d72805c"
+    },
+    {
+      "file": "raw/STOCH_DT4.csv",
+      "sha256": "db0281294d0cdf399ca424240c2acb7b31f54135814ffa84e43425b1771bbbaf"
+    },
+    {
+      "file": "raw/STOCH_NODISCONT.csv",
+      "sha256": "13ac8b222dd615122b7ad1a803d914b2e4736614c5741bee8babf6c42a067210"
+    },
+    {
+      "file": "raw/STOCH_NOP.csv",
+      "sha256": "008cabe1c493dd3ffb27e2729fe2b1b93e611f6241fd87fcd9efb4a1115ea363"
+    },
+    {
+      "file": "raw/STOCH_NORESOURCE.csv",
+      "sha256": "2cdc0035e4f1b256485534b7a3b54682d80dcd8d5445fde4b684581751ef749c"
+    },
+    {
+      "file": "raw/STOCH_NOSW.csv",
+      "sha256": "c6339e62f2d768d47428ffb8768a2b0b790246ad130b36119fe660f296784cdb"
+    },
+    {
+      "file": "raw/TRAJECTORY_STATIC_SUMMARIES.csv",
+      "sha256": "ade7ad93d6e3bab2783d7c41e1d62d41d40b2707ad917d101d4dc7c8cf3d3e67"
+    },
+    {
+      "file": "raw/TRAJECTORY_STOCHASTIC_SUMMARIES.csv",
+      "sha256": "7bf1dae67a81dcd98d9824115d0aa802997092cbfeecfddc2670184a8f7e2042"
+    },
+    {
+      "file": "raw/smoke.csv",
+      "sha256": "5f69498e613f720533d8e06d913ca7dc12a1326e004905c36b2917d193d70d44"
+    }
+  ],
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}

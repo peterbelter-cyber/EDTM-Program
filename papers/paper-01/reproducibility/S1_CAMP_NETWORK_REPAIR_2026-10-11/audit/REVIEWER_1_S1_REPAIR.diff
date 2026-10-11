@@ -1,0 +1,11 @@
+--- RESPONSE_TO_REVIEWER_1_FOR_V2_91.md
++++ RESPONSE_TO_REVIEWER_1_FOR_V2_91_S1_CORRECTED.md
+@@ -41,7 +41,7 @@
+ (EDTM v1.5, the gateway and catalogue robustness component, C12) and now in Section 4.5, Table 11 and Figure 11.
+ 
+ The separate camp-scale construction bears on the same concern: 145 of 150 lower-cost histories cross its fishing support threshold and
+-67 have positive fishing operational coverage at the endpoint, against 0 of 150 higher-cost histories on either count (Appendix B.4,
++68 have positive fishing operational coverage at the endpoint, against 0 of 150 higher-cost histories on either count (Appendix B.4,
+ Figure 13). This shows a lower-cost advantage under a different construction. It is an existence test, not an independent calibration;
+ because several features differ between S1 and EDTM, their different trajectory patterns do not isolate the cause of EDTM's bimodality.
+ 

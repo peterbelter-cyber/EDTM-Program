@@ -1,0 +1,4 @@
+scenario,runs,H_mean_final,N_mean_final,geometric_H_N_ratio,H_invention_rate,N_invention_rate,H_retention_rate,N_retention_rate
+"Stochastic mean-zero slack, 1,000-year regimes",150,144549.32596534467,10663.0838789718,9.761536748127805,0.52,0.0,0.4533333333333333,0.0
+"Stochastic mean-zero slack, 500-year regimes",40,115898.9717061375,10683.14095568,8.058363249660344,0.45,0.0,0.375,0.0
+"Stochastic mean-zero slack, 2,500-year regimes",40,129192.41231208251,10632.70957513525,8.619226148590396,0.4,0.0,0.375,0.0

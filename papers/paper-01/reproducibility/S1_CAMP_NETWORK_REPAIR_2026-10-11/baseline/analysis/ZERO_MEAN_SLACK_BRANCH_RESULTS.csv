@@ -1,0 +1,9 @@
+scenario,branch,runs,probability,H_mean_final,N_mean_final,geometric_ratio
+Static zero slack,H-only takeoff,50,0.5,222510.059682078,11387.568323413001,15.682334551910488
+Static zero slack,Both take off,0,0.0,,,
+Static zero slack,Neither takes off,50,0.5,50476.853292544,9781.4132753264,5.1363662686394385
+Static zero slack,N-only takeoff,0,0.0,,,
+"Stochastic mean-zero slack, 1,000-year regimes",H-only takeoff,78,0.52,225396.53194285257,11299.902946241795,16.66990129293489
+"Stochastic mean-zero slack, 1,000-year regimes",Both take off,0,0.0,,,
+"Stochastic mean-zero slack, 1,000-year regimes",Neither takes off,72,0.48,53741.530225069444,9973.196556095972,5.3621054620547275
+"Stochastic mean-zero slack, 1,000-year regimes",N-only takeoff,0,0.0,,,

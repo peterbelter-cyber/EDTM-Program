@@ -1,0 +1,7 @@
+{
+  "all_22_raw_endpoint_files_identical_between_runs": true,
+  "complete_trajectories": 50,
+  "trajectory_grid": "0 to 300000 years inclusive, 500-year increments; 601 rows each",
+  "output_strategy": "isolated chunk directories, completeness validation, atomic publication",
+  "initial_export_issue": "Five first-pass trajectory files were incomplete; final outputs were regenerated and validated. Endpoint files did not change."
+}

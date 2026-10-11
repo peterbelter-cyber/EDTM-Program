@@ -1,0 +1,33 @@
+--- baseline/source/zero_mean_slack_integrated_model.cpp
++++ source/zero_mean_slack_integrated_model.cpp
+@@ -122,7 +122,7 @@
+     Pop(const Land&l,const P&pp,bool h):L(&l),p(pp),Hline(h),n(l.n),N(n,0),near(n,0),occ(n,0),pos(n,-1){for(int k=0;k<3;k++)spec[k]=Specialty(p,k);for(int i:l.initial)add(i,p.camp0);}
+     int x(int i)const{return i%p.W;}int y(int i)const{return i/p.W;}
+     void add(int i,double people){if(occ[i]){N[i]+=people;return;}double d=near[i];for(auto&o:L->contact){int xx=x(i)+o.dx,yy=y(i)+o.dy;if(L->in(xx,yy))near[L->id(xx,yy)]+=o.w;}totaldeg+=2*d;occ[i]=1;N[i]=people;pos[i]=list.size();list.push_back(i);}
+-    void remove(int i){if(!occ[i])return;double d=near[i];for(auto&o:L->contact){int xx=x(i)+o.dx,yy=y(i)+o.dy;if(L->in(xx,yy)){int j=L->id(xx,yy);near[j]-=o.w;if(near[j]<0&&near[j]>-1e-10)near[j]=0;}}totaldeg-=2*d;int k=pos[i],last=list.back();list[k]=last;pos[last]=k;list.pop_back();pos[i]=-1;occ[i]=0;N[i]=0;near[i]=0;if(totaldeg<0&&totaldeg>-1e-8)totaldeg=0;}
++    void remove(int i){if(!occ[i])return;double d=near[i];for(auto&o:L->contact){int xx=x(i)+o.dx,yy=y(i)+o.dy;if(L->in(xx,yy)){int j=L->id(xx,yy);near[j]-=o.w;if(near[j]<0&&near[j]>-1e-10)near[j]=0;}}totaldeg-=2*d;int k=pos[i],last=list.back();list[k]=last;pos[last]=k;list.pop_back();pos[i]=-1;occ[i]=0;N[i]=0;/* Keep contributions of surviving neighbors at this vacant cell. */if(totaldeg<0&&totaldeg>-1e-8)totaldeg=0;}
+     double census()const{double s=0;for(int i:list)s+=N[i];return s;}double degree()const{return list.empty()?0:totaldeg/list.size();}double g()const{return 1-std::exp(-std::max(0.0,degree()));}double Nc()const{double z=census();return std::min(z,p.target_camp+std::max(0.0,z-p.target_camp)*g());}
+     double rho()const{double fs=std::min(tech[0],tech[2]),ps=std::min(tech[1],tech[2]),a=std::min({tech[0],tech[1],tech[2]});return 1+p.syn_fish_store*fs+p.syn_proj_store*ps+p.syn_all*a;}
+     bool prereq(int k)const{return k==0||(k==1?tech[0]>=.40:(tech[0]>=.50&&tech[1]>=.40));}
+--- baseline/source/zero_mean_slack_integrated_model_dt10.cpp
++++ source/zero_mean_slack_integrated_model_dt10.cpp
+@@ -122,7 +122,7 @@
+     Pop(const Land&l,const P&pp,bool h):L(&l),p(pp),Hline(h),n(l.n),N(n,0),near(n,0),occ(n,0),pos(n,-1){for(int k=0;k<3;k++)spec[k]=Specialty(p,k);for(int i:l.initial)add(i,p.camp0);}
+     int x(int i)const{return i%p.W;}int y(int i)const{return i/p.W;}
+     void add(int i,double people){if(occ[i]){N[i]+=people;return;}double d=near[i];for(auto&o:L->contact){int xx=x(i)+o.dx,yy=y(i)+o.dy;if(L->in(xx,yy))near[L->id(xx,yy)]+=o.w;}totaldeg+=2*d;occ[i]=1;N[i]=people;pos[i]=list.size();list.push_back(i);}
+-    void remove(int i){if(!occ[i])return;double d=near[i];for(auto&o:L->contact){int xx=x(i)+o.dx,yy=y(i)+o.dy;if(L->in(xx,yy)){int j=L->id(xx,yy);near[j]-=o.w;if(near[j]<0&&near[j]>-1e-10)near[j]=0;}}totaldeg-=2*d;int k=pos[i],last=list.back();list[k]=last;pos[last]=k;list.pop_back();pos[i]=-1;occ[i]=0;N[i]=0;near[i]=0;if(totaldeg<0&&totaldeg>-1e-8)totaldeg=0;}
++    void remove(int i){if(!occ[i])return;double d=near[i];for(auto&o:L->contact){int xx=x(i)+o.dx,yy=y(i)+o.dy;if(L->in(xx,yy)){int j=L->id(xx,yy);near[j]-=o.w;if(near[j]<0&&near[j]>-1e-10)near[j]=0;}}totaldeg-=2*d;int k=pos[i],last=list.back();list[k]=last;pos[last]=k;list.pop_back();pos[i]=-1;occ[i]=0;N[i]=0;/* Keep contributions of surviving neighbors at this vacant cell. */if(totaldeg<0&&totaldeg>-1e-8)totaldeg=0;}
+     double census()const{double s=0;for(int i:list)s+=N[i];return s;}double degree()const{return list.empty()?0:totaldeg/list.size();}double g()const{return 1-std::exp(-std::max(0.0,degree()));}double Nc()const{double z=census();return std::min(z,p.target_camp+std::max(0.0,z-p.target_camp)*g());}
+     double rho()const{double fs=std::min(tech[0],tech[2]),ps=std::min(tech[1],tech[2]),a=std::min({tech[0],tech[1],tech[2]});return 1+p.syn_fish_store*fs+p.syn_proj_store*ps+p.syn_all*a;}
+     bool prereq(int k)const{return k==0||(k==1?tech[0]>=.40:(tech[0]>=.50&&tech[1]>=.40));}
+--- baseline/source/zero_mean_slack_integrated_model_dt4.cpp
++++ source/zero_mean_slack_integrated_model_dt4.cpp
+@@ -122,7 +122,7 @@
+     Pop(const Land&l,const P&pp,bool h):L(&l),p(pp),Hline(h),n(l.n),N(n,0),near(n,0),occ(n,0),pos(n,-1){for(int k=0;k<3;k++)spec[k]=Specialty(p,k);for(int i:l.initial)add(i,p.camp0);}
+     int x(int i)const{return i%p.W;}int y(int i)const{return i/p.W;}
+     void add(int i,double people){if(occ[i]){N[i]+=people;return;}double d=near[i];for(auto&o:L->contact){int xx=x(i)+o.dx,yy=y(i)+o.dy;if(L->in(xx,yy))near[L->id(xx,yy)]+=o.w;}totaldeg+=2*d;occ[i]=1;N[i]=people;pos[i]=list.size();list.push_back(i);}
+-    void remove(int i){if(!occ[i])return;double d=near[i];for(auto&o:L->contact){int xx=x(i)+o.dx,yy=y(i)+o.dy;if(L->in(xx,yy)){int j=L->id(xx,yy);near[j]-=o.w;if(near[j]<0&&near[j]>-1e-10)near[j]=0;}}totaldeg-=2*d;int k=pos[i],last=list.back();list[k]=last;pos[last]=k;list.pop_back();pos[i]=-1;occ[i]=0;N[i]=0;near[i]=0;if(totaldeg<0&&totaldeg>-1e-8)totaldeg=0;}
++    void remove(int i){if(!occ[i])return;double d=near[i];for(auto&o:L->contact){int xx=x(i)+o.dx,yy=y(i)+o.dy;if(L->in(xx,yy)){int j=L->id(xx,yy);near[j]-=o.w;if(near[j]<0&&near[j]>-1e-10)near[j]=0;}}totaldeg-=2*d;int k=pos[i],last=list.back();list[k]=last;pos[last]=k;list.pop_back();pos[i]=-1;occ[i]=0;N[i]=0;/* Keep contributions of surviving neighbors at this vacant cell. */if(totaldeg<0&&totaldeg>-1e-8)totaldeg=0;}
+     double census()const{double s=0;for(int i:list)s+=N[i];return s;}double degree()const{return list.empty()?0:totaldeg/list.size();}double g()const{return 1-std::exp(-std::max(0.0,degree()));}double Nc()const{double z=census();return std::min(z,p.target_camp+std::max(0.0,z-p.target_camp)*g());}
+     double rho()const{double fs=std::min(tech[0],tech[2]),ps=std::min(tech[1],tech[2]),a=std::min({tech[0],tech[1],tech[2]});return 1+p.syn_fish_store*fs+p.syn_proj_store*ps+p.syn_all*a;}
+     bool prereq(int k)const{return k==0||(k==1?tech[0]>=.40:(tech[0]>=.50&&tech[1]>=.40));}

@@ -1,0 +1,20 @@
+[
+  {
+    "file": "zero_mean_slack_integrated_model.cpp",
+    "original_sha256": "792594ce4225ce61d0f91594ba29d0a1ca9c480e58b12f6a8a2f9c75be53aa41",
+    "corrected_sha256": "2a86c528afae51d6befc975257e249d9efba39d8dbffe4936dcc835483492b55",
+    "change": "Remove erroneous near[i]=0 on camp removal; retain surviving-neighbor contributions."
+  },
+  {
+    "file": "zero_mean_slack_integrated_model_dt10.cpp",
+    "original_sha256": "148a16551ec8c32f110dcd672b7cf1fec09b4773194ee2f82184f82c1651ff14",
+    "corrected_sha256": "266d70c5dce30409864ca7c395713cd507b1da89a7edf1e22b456fc9f45bbaae",
+    "change": "Remove erroneous near[i]=0 on camp removal; retain surviving-neighbor contributions."
+  },
+  {
+    "file": "zero_mean_slack_integrated_model_dt4.cpp",
+    "original_sha256": "deb5ccccf9db66e6ea7685b4f1d7baa6ac9c162e5aa8dc93e5f1f80d787a0021",
+    "corrected_sha256": "3024786aaece669a92d6ff9e59b05521c28fef483338d8d1251eaaeca945d54b",
+    "change": "Remove erroneous near[i]=0 on camp removal; retain surviving-neighbor contributions."
+  }
+]
