@@ -1,0 +1,31 @@
+# Large / generated artifacts (deposit off-repo, record in MANIFEST.md)
+*.zip
+*.tar.gz
+*.h5
+*.hdf5
+*.npz
+*.parquet
+papers/*/simulation/output/
+papers/*/data/raw/
+
+# LaTeX build
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
